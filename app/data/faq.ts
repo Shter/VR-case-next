@@ -1,0 +1,75 @@
+import type { FaqCategory } from '@/types/allTypes';
+
+export const faqCategories: FaqCategory[] = [
+    {
+        title: 'Dispositivos y tecnología',
+        items: [
+            { question: '¿Cuánto tiempo funcionan los visores sin recarga?', answer: 'Cada Meta Quest 3 ofrece aproximadamente 2 horas de uso continuo. Entregamos los equipos cargados y con baterías externas para extender cada sesión.' },
+            { question: '¿Cuánto dura cada batería externa y el ciclo completo con dos?', answer: 'Cada batería externa aporta cerca de 2 horas adicionales. Con el visor y dos baterías, podés contar con hasta 6 horas aproximadas de uso, según la aplicación.' },
+            { question: '¿Tengo que cargar los dispositivos antes de usarlos?', answer: 'No. Llevamos los visores y accesorios listos para usar, cargados y revisados.' },
+            { question: '¿Necesito una computadora o teléfono?', answer: 'No. Meta Quest 3 funciona de manera autónoma: no necesita PC ni conexión permanente con un teléfono.' },
+            { question: '¿Necesito internet para usar VR?', answer: 'Los juegos instalados funcionan sin internet. La conexión solo puede ser necesaria para experiencias online, actualizaciones o contenido que requiera red.' },
+            { question: '¿Es difícil usar VR por primera vez?', answer: 'No. La interfaz es intuitiva, damos una explicación breve y seleccionamos juegos fáciles de aprender para quienes debutan en VR.' },
+            { question: '¿Puedo usar el visor si uso anteojos?', answer: 'Sí, en la mayoría de los casos los anteojos entran cómodamente. Si usás un marco grande, avisános para preparar la mejor alternativa.' },
+            { question: '¿Todos los dispositivos son iguales?', answer: 'Trabajamos con Meta Quest 3 originales, configurados con el mismo estándar de contenido, higiene y accesorios.' },
+            { question: '¿Puedo alquilar equipos para probarlos antes de un evento?', answer: 'Sí, podemos coordinar un alquiler de prueba sujeto a disponibilidad para que conozcas el equipo y elijas el formato del evento.' },
+        ],
+    },
+    {
+        title: 'Juegos y contenido',
+        items: [
+            { question: '¿Qué juegos están instalados y cuántos hay?', answer: 'Contamos con más de 100 juegos y experiencias. Podés ver opciones en la sección Juegos y, antes del evento, te ayudamos a armar una selección.' },
+            { question: '¿Qué géneros hay? ¿Hay opciones para chicos y adultos?', answer: 'Hay acción, ritmo, deportes, aventura, simulación, puzles, educación y exploración. Adaptamos la selección a las edades e intereses del grupo.' },
+            { question: '¿Se puede jugar de a dos o con varios participantes?', answer: 'Sí. Tenemos experiencias multijugador para varios visores; te recomendamos las mejores opciones según la cantidad de equipos.' },
+            { question: '¿Todos los juegos tienen multijugador?', answer: 'No. Algunos son individuales y otros permiten jugar en simultáneo. Indicamos cuáles son compatibles al planificar la experiencia.' },
+            { question: '¿Qué pasa si no sé qué juegos elegir?', answer: 'Contanos la edad de los invitados, cantidad de personas y tipo de evento; proponemos una selección equilibrada y fácil de disfrutar.' },
+            { question: '¿Pueden instalar un juego específico?', answer: 'Consultanos el título con anticipación. Revisamos compatibilidad, licencia y espacio disponible para confirmar si podemos incluirlo.' },
+            { question: '¿Puedo instalar mi propia app o APK, o probar una aplicación?', answer: 'Podemos evaluar aplicaciones propias previamente, siempre que sean compatibles y seguras. La revisión y prueba deben coordinarse antes del evento.' },
+            { question: '¿Puedo cargar mis propios videos 360°?', answer: 'Sí. Podemos preparar videos panorámicos 360° si los recibimos con anticipación en un formato compatible.' },
+            { question: '¿Se cobra extra por juegos, apps o videos adicionales?', answer: 'El catálogo habitual está incluido. Las instalaciones especiales, pruebas de apps o preparación de contenido se cotizan según el trabajo necesario.' },
+        ],
+    },
+    {
+        title: 'VR para eventos',
+        items: [
+            { question: '¿VR sirve para cumpleaños infantiles, fiestas adolescentes y eventos familiares?', answer: 'Sí. Preparamos experiencias adecuadas para la edad y el espacio, desde juegos tranquilos para chicos hasta desafíos grupales para adolescentes y adultos.' },
+            { question: '¿Pueden organizar una zona VR en un evento corporativo?', answer: 'Sí. Diseñamos propuestas para team buildings, ferias, lanzamientos, activaciones y celebraciones corporativas.' },
+            { question: '¿Cuántas personas pueden probar VR en 2, 3 o 4 horas?', answer: 'Depende de la cantidad de visores y duración de cada turno. Contanos cuántos equipos e invitados habrá para calcular una rotación realista.' },
+            { question: '¿Necesito un operador? ¿Puedo alquilar sin uno?', answer: 'Para eventos con mucho flujo recomendamos un operador. También hay alquileres autogestionados: entregamos todo listo, con instrucciones claras y soporte remoto.' },
+            { question: '¿Se puede usar VR al aire libre?', answer: 'Solo en un área protegida, sin sol directo y con una superficie segura. La luz intensa y el clima pueden afectar la experiencia y el cuidado del equipo.' },
+            { question: '¿Cuánto espacio libre necesito?', answer: 'Idealmente, reservá un área despejada de aproximadamente 2 × 2 metros por participante. Para experiencias sentadas o tranquilas podemos trabajar con menos espacio.' },
+            { question: '¿Se puede usar VR en un ambiente chico?', answer: 'Sí. Elegimos experiencias sentadas o de bajo movimiento y configuramos los límites de seguridad de acuerdo con el lugar.' },
+            { question: '¿Sirve para exposiciones, presentaciones y acciones de marca?', answer: 'Sí. La VR atrae visitantes, permite mostrar productos, presentar contenido inmersivo y generar una experiencia memorable.' },
+        ],
+    },
+    {
+        title: 'Alquiler, entrega y reservas',
+        items: [
+            { question: '¿Cuál es el plazo mínimo de alquiler?', answer: 'El alquiler más corto es por 4 horas, con uso de 4 a 6 horas según el horario coordinado.' },
+            { question: '¿Qué incluye el alquiler?', answer: 'Incluye visores Meta Quest 3 configurados, controles, contenido acordado, baterías y accesorios necesarios para la experiencia.' },
+            { question: '¿La entrega y el retiro están incluidos?', answer: 'La entrega se coordina según la zona y el plan. Confirmamos el costo, si corresponde, antes de la reserva.' },
+            { question: '¿Puedo retirar los equipos personalmente?', answer: 'Consultanos tu zona y horario. Cuando la logística lo permite, coordinamos retiro y devolución.' },
+            { question: '¿Cómo pago y emiten factura?', answer: 'Informamos los medios de pago al confirmar la reserva y podemos emitir factura; indicá los datos de facturación que necesitás.' },
+            { question: '¿Cómo reservo, cambio o cancelo una fecha?', answer: 'Escribinos por WhatsApp con fecha, horario, ubicación y cantidad de visores. Los cambios o cancelaciones se revisan según anticipación y disponibilidad.' },
+            { question: '¿Hacen entregas fuera de CABA y cuánto cuestan?', answer: 'Sí, evaluamos entregas en Zona Norte y otras áreas cercanas. El valor depende de la dirección, horario y logística de retiro.' },
+            { question: '¿Puedo elegir la franja de entrega y cuándo retiran un alquiler de 24 horas?', answer: 'Sí, coordinamos una franja conveniente con anticipación y acordamos también el horario de retiro desde la entrega.' },
+            { question: '¿En qué estado llegan los equipos? ¿Traen estuches?', answer: 'Los entregamos limpios, revisados, cargados y protegidos en sus estuches para un traslado seguro.' },
+            { question: '¿Incluyen instrucciones, ayuda para elegir juegos y soporte?', answer: 'Sí. Recibís una explicación de uso, ayuda para elegir juegos y soporte remoto ante cualquier consulta técnica durante el alquiler.' },
+            { question: '¿Con cuánta anticipación conviene reservar?', answer: 'Cuanto antes, mejor, especialmente para fines de semana y fechas de eventos. Recomendamos consultar apenas tengas definida la fecha.' },
+            { question: '¿Cuánto demora la preparación y puedo pedir juegos a último momento?', answer: 'Preparamos cada pedido antes de la entrega. Los pedidos especiales requieren anticipación; sumamos cambios de último momento si el tiempo y la disponibilidad lo permiten.' },
+            { question: '¿Qué hago si surge un problema técnico durante el alquiler?', answer: 'Contactanos por el canal indicado en la entrega. Te guiamos de forma remota y, si la logística lo permite, buscamos una solución o reemplazo.' },
+        ],
+    },
+    {
+        title: 'Seguridad y comodidad',
+        items: [
+            { question: '¿Desde qué edad pueden usar VR los chicos?', answer: 'Meta recomienda Meta Quest para mayores de 10 años. En menores, el uso debe ser breve, supervisado por un adulto y con contenido apropiado para su edad.' },
+            { question: '¿Hay un límite de tiempo recomendado para chicos?', answer: 'Sugerimos turnos cortos, descansos frecuentes y observar cómo se siente cada participante. La duración ideal depende de la edad y de la experiencia.' },
+            { question: '¿Los chicos pueden usar VR sin supervisión?', answer: 'No lo recomendamos. Un adulto debe acompañar la experiencia, especialmente en menores o durante las primeras sesiones.' },
+            { question: '¿La VR puede causar mareo o molestias?', answer: 'Algunas personas pueden sentir incomodidad. Elegimos opciones cómodas para principiantes y recomendamos parar ante cualquier molestia.' },
+            { question: '¿Hay juegos sin movimientos intensos?', answer: 'Sí. Disponemos de experiencias sentadas, de ritmo suave, exploración y puzles para quienes prefieren evitar movimientos rápidos.' },
+            { question: '¿Es seguro para alguien que nunca usó VR?', answer: 'Sí, con una introducción breve, un espacio despejado y experiencias adecuadas para principiantes.' },
+            { question: '¿Necesito preparar un espacio especial?', answer: 'Solo un sector despejado, sin muebles u obstáculos. Antes de empezar definimos los límites de juego y explicamos las pautas de seguridad.' },
+        ],
+    },
+];

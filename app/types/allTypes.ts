@@ -43,6 +43,16 @@ export type HeaderMenuProps = {
     items: NavItem[];
 };
 
+export type FaqItem = {
+    question: string;
+    answer: string;
+};
+
+export type FaqCategory = {
+    title: string;
+    items: FaqItem[];
+};
+
 export type ClickAwayOptions = {
     events?: Array<keyof WindowEventMap>;
     ignoreRefs?: RefObject<HTMLElement | null>[];
