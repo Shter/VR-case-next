@@ -49,12 +49,12 @@ section[id] {
   font-size: 1.8rem;
 }
 
-nav ul li a {
+nav:not(.faq-section-nav) ul li a {
   position: relative;
   display: inline-block;
 }
 
-nav ul li a::after {
+nav:not(.faq-section-nav) ul li a::after {
   content: '';
   position: absolute;
   bottom: -5px;
@@ -65,7 +65,7 @@ nav ul li a::after {
   transition: var(--transition);
 }
 
-nav ul li a:hover::after {
+nav:not(.faq-section-nav) ul li a:hover::after {
   width: 100%;
 }
 

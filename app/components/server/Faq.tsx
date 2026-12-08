@@ -4,16 +4,29 @@ import { faqCategories } from '@/app/data/faq';
 export function Faq() {
     return (
         <section className="py-10 text-white md:py-16" aria-labelledby="faq-title">
-            <div className="container max-w-5xl">
-                <div className="mx-auto mb-10 max-w-3xl text-center">
-                    <p className="mb-2 font-semibold uppercase tracking-[0.2em] text-secondary">Preguntas frecuentes</p>
-                    <h2 id="faq-title" className="text-3xl font-bold md:text-4xl">Todo lo que necesitás saber antes de vivir la VR</h2>
-                    <p className="mt-4 text-white/80">Respuestas sobre equipos, juegos, eventos, alquiler y seguridad.</p>
+            <div className="container pt-10">
+                <div className="mx-auto mb-10 text-center">
+                    <h1 id="faq-title" className="text-4xl md:text-5xl font-extrabold mb-6 md:mb-8">Todo lo que necesitás saber antes de vivir la VR</h1>
+                    <p className="mt-4 text-white/80">Preguntas frecuentes, respuestas sobre equipos, juegos, eventos, alquiler y seguridad</p>
                 </div>
+
+                <nav aria-label="Secciones de preguntas frecuentes" className="faq-section-nav mb-10 rounded-2xl border border-white/20 bg-white/5 p-5 backdrop-blur">
+                    <h2 className="mb-4 text-lg font-semibold text-secondary">Navegación por la sección de preguntas frecuentes</h2>
+                    <ul className="flex flex-nowrap items-stretch gap-3">
+                        {faqCategories.slice(1).map((category, categoryIndex) => (
+                            <li key={category.title} className=" min-w-0 flex-1 basis-0">
+                                <a href={`#faq-category-${categoryIndex + 1}`} className="flex h-14 w-full items-center justify-center rounded-xl border border-white/10 px-4 py-3 text-center text-sm font-semibold leading-tight text-white transition hover:border-secondary hover:text-secondary focus:outline-none focus:ring-2 focus:ring-secondary">
+                                    {category.title}
+                                </a>
+                            </li>
+                        ))}
+                    </ul>
+                </nav>
+
                 <div className="space-y-8">
-                    {faqCategories.map((category) => (
-                        <section key={category.title} aria-labelledby={`faq-${category.title}`}>
-                            <h3 id={`faq-${category.title}`} className="mb-4 text-2xl font-semibold text-secondary">{category.title}</h3>
+                    {faqCategories.map((category, categoryIndex) => (
+                        <section id={`faq-category-${categoryIndex}`} key={category.title} aria-labelledby={`faq-heading-${categoryIndex}`}>
+                            <h3 id={`faq-heading-${categoryIndex}`} className="mb-4 text-2xl font-semibold text-secondary">{category.title}</h3>
                             <div className="space-y-3">
                                 {category.items.map((item) => (
                                     <details key={item.question} className="group rounded-2xl border border-white/20 bg-white/5 px-5 py-1 backdrop-blur">
@@ -27,7 +40,8 @@ export function Faq() {
                         </section>
                     ))}
                 </div>
-                <p className="mt-10 text-center text-white/80">¿Tu consulta no aparece? <Link href="/#contact" className="font-semibold text-secondary hover:underline">Escribinos y armamos una propuesta a medida.</Link></p>
+
+                <p className="mt-10 text-center text-white/80">Tu consulta no aparece? <Link href="/#contact" className="text-accent font-bold hover:underline">Escribinos y armamos una propuesta a medida.</Link></p>
             </div>
         </section>
     );
