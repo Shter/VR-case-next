@@ -9,6 +9,7 @@ export const navItems: NavItem[] = [
     { href: { pathname: '/', hash: 'features' } satisfies UrlObject, label: 'Ventajas' },
     { href: '/juegos' satisfies Route, label: 'Juegos' },
     { href: '/alquiler' satisfies Route, label: 'Precios' },
+    { href: '/faq' satisfies Route, label: 'FAQ' },
     { href: { pathname: '/', hash: 'contact' } satisfies UrlObject, label: 'Contactos' },
 ];
 

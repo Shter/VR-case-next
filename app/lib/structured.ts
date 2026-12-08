@@ -1,4 +1,5 @@
 import { pricingItems } from '@/app/constants';
+import { faqCategories } from '@/app/data/faq';
 import type { Offer } from '@/types/allTypes';
 import { absoluteAsset, site } from '@/lib/site';
 
@@ -259,6 +260,21 @@ export const pricingRentalLd = () => ({
         item: offer
     })),
     provider: { "@id": `${site.url}/#rental-service` }
+});
+
+export const faqLd = () => ({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": `${site.url}/faq#faq`,
+    inLanguage: "es-AR",
+    mainEntity: faqCategories.flatMap((category) => category.items).map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer
+        }
+    }))
 });
 
 export const vrBuenosAiresBreadcrumbLd = () => ({
