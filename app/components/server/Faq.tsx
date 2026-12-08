@@ -12,9 +12,9 @@ export function Faq() {
 
                 <nav aria-label="Secciones de preguntas frecuentes" className="faq-section-nav mb-10 rounded-2xl border border-white/20 bg-white/5 p-5 backdrop-blur">
                     <h2 className="mb-4 text-lg font-semibold text-secondary">Navegación por la sección de preguntas frecuentes</h2>
-                    <ul className="flex flex-nowrap items-stretch gap-3">
+                    <ul className="flex flex-col items-stretch gap-3 sm:flex-row sm:flex-nowrap">
                         {faqCategories.slice(1).map((category, categoryIndex) => (
-                            <li key={category.title} className=" min-w-0 flex-1 basis-0">
+                            <li key={category.title} className="flex w-full sm:min-w-0 sm:flex-1 sm:basis-0">
                                 <a href={`#faq-category-${categoryIndex + 1}`} className="flex h-14 w-full items-center justify-center rounded-xl border border-white/10 px-4 py-3 text-center text-sm font-semibold leading-tight text-white transition hover:border-secondary hover:text-secondary focus:outline-none focus:ring-2 focus:ring-secondary">
                                     {category.title}
                                 </a>

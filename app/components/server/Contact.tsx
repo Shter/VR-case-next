@@ -51,52 +51,58 @@ export function Contact() {
                 alignItems="center"
             >
                 <Tooltip title="WhatsApp: +54 9 11 2782-7150" enterDelay={200} leaveDelay={0}>
-                    <Button
-                        component="a"
-                        href="https://wa.me/5491127827150"
-                        target="_blank"
-                        rel="nofollow noopener"
-                        variant="contained"
-                        disableElevation
-                        aria-label="Contactar por WhatsApp"
-                        sx={contactButtonSx('var(--color-accent)', 'var(--color-accent)')}
-                    >
-                        <Image src={asset('/icons/whatsapp.svg')} alt="" width={40} height={40} priority/>
-                    </Button>
+                    <span>
+                        <Button
+                            component="a"
+                            href="https://wa.me/5491127827150"
+                            target="_blank"
+                            rel="nofollow noopener"
+                            variant="contained"
+                            disableElevation
+                            aria-label="Contactar por WhatsApp"
+                            sx={contactButtonSx('var(--color-accent)', 'var(--color-accent)')}
+                        >
+                            <Image src={asset('/icons/whatsapp.svg')} alt="" width={40} height={40} priority/>
+                        </Button>
+                    </span>
                 </Tooltip>
 
                 <Tooltip title="instagram.com/vr.case.ar" enterDelay={200} leaveDelay={0}>
-                    <Button
-                        component="a"
-                        href="https://instagram.com/vr.case.ar"
-                        target="_blank"
-                        rel="nofollow noopener"
-                        variant="contained"
-                        disableElevation
-                        aria-label="Contactar por Instagram"
-                        sx={contactButtonSx('color-mix(in srgb, #1B449E 90%, transparent)', 'var(--color-primary)')}
-                    >
-                        <Image src={asset('/icons/instagram.svg')} alt="" width={40} height={40}/>
-                    </Button>
+                    <span>
+                        <Button
+                            component="a"
+                            href="https://instagram.com/vr.case.ar"
+                            target="_blank"
+                            rel="nofollow noopener"
+                            variant="contained"
+                            disableElevation
+                            aria-label="Contactar por Instagram"
+                            sx={contactButtonSx('color-mix(in srgb, #1B449E 90%, transparent)', 'var(--color-primary)')}
+                        >
+                            <Image src={asset('/icons/instagram.svg')} alt="" width={40} height={40}/>
+                        </Button>
+                    </span>
                 </Tooltip>
 
                 <Tooltip title="vr.case.ar@gmail.com" enterDelay={200} leaveDelay={0}>
-                    <Button
-                        component="a"
-                        href="mailto:vr.case.ar@gmail.com"
-                        variant="contained"
-                        disableElevation
-                        aria-label="Contactar por email"
-                        sx={contactButtonSx('var(--color-secondary)', 'var(--color-primary)')}
-                    >
-                        <Image
-                            src="/assets/icons/email-icon.svg"
-                            alt=""
-                            width={40}
-                            height={40}
-                            className="brightness-0 invert"
-                        />
-                    </Button>
+                    <span>
+                        <Button
+                            component="a"
+                            href="mailto:vr.case.ar@gmail.com"
+                            variant="contained"
+                            disableElevation
+                            aria-label="Contactar por email"
+                            sx={contactButtonSx('var(--color-secondary)', 'var(--color-primary)')}
+                        >
+                            <Image
+                                src="/assets/icons/email-icon.svg"
+                                alt=""
+                                width={40}
+                                height={40}
+                                className="brightness-0 invert"
+                            />
+                        </Button>
+                    </span>
                 </Tooltip>
             </Stack>
         </div>
