@@ -15,7 +15,7 @@ export function Faq() {
                     <ul className="flex flex-col items-stretch gap-3 sm:flex-row sm:flex-nowrap">
                         {faqCategories.slice(1).map((category, categoryIndex) => (
                             <li key={category.title} className="flex w-full sm:min-w-0 sm:flex-1 sm:basis-0">
-                                <a href={`#faq-category-${categoryIndex + 1}`} className="flex h-14 w-full items-center justify-center rounded-xl border border-white/10 px-4 py-3 text-center text-sm font-semibold leading-tight text-white transition hover:border-secondary hover:text-secondary focus:outline-none focus:ring-2 focus:ring-secondary">
+                                <a href={`#faq-category-${categoryIndex + 1}`} className="flex h-14 w-full cursor-pointer items-center justify-center rounded-xl border border-secondary bg-secondary/20 px-4 py-3 text-center text-sm font-semibold leading-tight text-secondary shadow-[0_8px_20px_rgba(0,0,0,0.25)] transition duration-300 hover:-translate-y-1 hover:bg-secondary/30 hover:text-white hover:shadow-[0_12px_26px_rgba(0,0,0,0.35)] focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2 focus:ring-offset-dark active:translate-y-0">
                                     {category.title}
                                 </a>
                             </li>
