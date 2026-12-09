@@ -50,7 +50,7 @@ export function Contact() {
                 justifyContent="center"
                 alignItems="center"
             >
-                <Tooltip title="WhatsApp: +54 9 11 2782-7150" enterDelay={200} leaveDelay={0}>
+                <Tooltip title="WhatsApp: +54 11 2782-7150" enterDelay={200} leaveDelay={0}>
                     <span>
                         <Button
                             component="a"

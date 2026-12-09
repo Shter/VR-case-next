@@ -13,7 +13,7 @@ const localBusinessSchema = {
     '@type': 'LocalBusiness',
     name: 'VR.CASE',
     url: site.url,
-    telephone: '+54-11-2782-7150',
+    telephone: '+54 11 2782-7150',
     address: {
         '@type': 'PostalAddress',
         addressLocality: 'Buenos Aires',
