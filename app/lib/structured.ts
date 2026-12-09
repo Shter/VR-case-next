@@ -65,7 +65,7 @@ function resolveProductImage(headsets: number) {
 function createProductDescription(offer: Offer) {
     const periodLabel =
         offer.period === '2h'
-            ? 'Sesiones intensivas de 2 a 4 horas'
+            ? 'Sesiones intensivas de 4 horas'
             : offer.period === 'day'
               ? 'Cobertura completa por día'
               : 'Reserva semanal con soporte extendido';

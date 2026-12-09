@@ -78,7 +78,7 @@ export default function Page() {
                         <h2 className="text-2xl font-semibold">Cómo elegir el plan ideal</h2>
 
                         <p>
-                            Para demos breves o stands itinerantes recomendamos la modalidad por 2 a 4 horas. Los
+                            Para demos breves o stands itinerantes recomendamos la modalidad 4 horas. Los
                             eventos corporativos y activaciones de marketing suelen funcionar mejor con el plan diario,
                             mientras que producciones prolongadas optan por la semana completa
                         </p>
