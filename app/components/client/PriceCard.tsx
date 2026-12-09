@@ -1,5 +1,3 @@
-"use client";
-
 import { ReserveDialog } from '@/components/client/ReserveDialog';
 import type { PriceCardProps } from '@/types/allTypes';
 import { hourlyRentalNotice } from '@/app/constants';
