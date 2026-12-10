@@ -87,10 +87,10 @@ export default function Page() {
 
             <section className="container mb-12">
                 <div className="space-y-2">
-                    <div className="flex flex-col gap-1 text-center md:text-left md:flex-row md:items-center md:gap-3">
-                        <h2 className="text-2xl font-semibold">Beneficios de alquilar con</h2>
-                        <span className="header-logo font-bold text-xl">VR<span className="text-secondary">.CASE</span></span>
-                    </div>
+                    <h2 className="text-center text-2xl font-semibold md:text-left">
+                        Beneficios de alquilar con{' '}
+                        <span className="header-logo text-xl font-bold">VR<span className="text-secondary">.CASE</span></span>
+                    </h2>
 
                     <p>
                         Aprovechá la logística especializada en VR: monitoreamos estado de baterías, actualizaciones
