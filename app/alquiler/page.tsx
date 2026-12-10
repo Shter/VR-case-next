@@ -96,7 +96,7 @@ export default function Page() {
                         Aprovechá la logística especializada en VR: monitoreamos estado de baterías, actualizaciones
                         de software y protocolos de higiene para que no pierdas tiempo técnico. Visitá la página de&nbsp;
                         <Link href="/vr-buenos-aires" className="text-accent font-bold hover:underline">VR Buenos Aires</Link>
-                        &nbsp;para conocer escenarios de uso, testimonios y recomendaciones de experiencias temáticas
+                        &nbsp;para conocer escenarios de uso y recomendaciones de experiencias temáticas
                     </p>
                 </div>
             </section>
