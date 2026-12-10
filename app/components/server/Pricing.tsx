@@ -1,11 +1,18 @@
 import { PricingMatrix } from '@/components/client/PricingMatrix';
 import { PriceCard } from '@/components/client/PriceCard';
 import { pricingHeadsetOptions, pricingItems } from '@/app/constants';
+import Link from 'next/link';
 
 export function Pricing() {
     return (
         <section id="price" className="py-6">
             <div className="container space-y-6">
+                <p className="text-center text-sm text-white/70">
+                    Fechas festivas: en feriados, vísperas y fines de semana largos los precios pueden variar. Consultá la tarifa por{' '}
+                    <Link href="https://wa.me/5491127827150" target="_blank" rel="noopener noreferrer" className="text-accent font-bold hover:underline">WhatsApp</Link> o{' '}
+                    <Link href="https://instagram.com/vr.case.ar" target="_blank" rel="noopener noreferrer" className="text-accent font-bold hover:underline">Instagram</Link>.
+                </p>
+
                 <PricingMatrix options={pricingHeadsetOptions}>
                     {pricingHeadsetOptions.map((option, optionIndex) => {
                         const offers = pricingItems[option.value] ?? [];

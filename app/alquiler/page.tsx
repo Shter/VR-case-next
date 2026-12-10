@@ -5,12 +5,6 @@ import { homeRentalLd, pricingBreadcrumbLd, pricingRentalLd } from '@/lib/struct
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
-const AccentNoticeIcon = () => (
-    <span className="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full border-3 border-accent text-2xl leading-none">
-        !
-    </span>
-);
-
 export const metadata: Metadata = {
     title: 'Precios de alquiler VR en Buenos Aires (Meta Quest 3)',
     description:
@@ -51,11 +45,6 @@ export default function Page() {
                         instalación guiada, soporte remoto durante la experiencia del equipamiento
                     </p>
 
-                    <div className="self-center flex items-center gap-4 w-fit rounded-2xl text-center py-4 px-4 md:px-6 font-bold text-accent">
-                        <AccentNoticeIcon />
-                        <span>LOS PRECIOS PARA FECHAS FESTIVAS SE CONSULTAN CON EL OPERADOR</span>
-                        <AccentNoticeIcon />
-                    </div>
                 </div>
             </div>
 
