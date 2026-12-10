@@ -5,7 +5,7 @@ import { Features }      from "@/components/server/Features";
 import { PricingTeaser } from "@/components/server/PricingTeaser";
 import { Contact }       from "@/components/server/Contact";
 import { JsonLd }                                          from "@/components/server/JsonLd";
-import { homeBreadcrumbLd, homeRentalLd, pricingRentalLd } from "@/lib/structured";
+import { homeRentalLd } from '@/lib/structured';
 
 export const metadata = createPageMetadata({
     title: 'Alquiler VR Meta Quest 3 Buenos Aires',
@@ -17,8 +17,6 @@ export default function Page() {
     return (
         <>
             <JsonLd data={homeRentalLd()} />
-            <JsonLd data={homeBreadcrumbLd()} />
-            <JsonLd data={pricingRentalLd()} />
 
             <Hero />
             <About />

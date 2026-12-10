@@ -17,6 +17,7 @@ import { GAMES_CATALOG_PAGE_SIZE } from '@/app/juegos/constants';
 import { fetchPreviewForGame } from '@/lib/games/previews';
 import { JsonLd } from '@/components/server/JsonLd';
 import { createPageMetadata } from '@/lib/metadata';
+import { juegoBreadcrumbLd } from '@/lib/structured';
 
 export async function generateMetadata({ params }: PageProps) {
     const paramsValue = await params;
@@ -79,6 +80,7 @@ export default async function JuegoModalPage({ params, searchParams }: PageProps
 
     return (
         <>
+            <JsonLd data={juegoBreadcrumbLd(game, String(game.id))} />
             <JsonLd data={gameSchema} />
             <JuegosCatalogSection
                 initialGames={initialData.games}

@@ -1,6 +1,6 @@
 import { JsonLd } from '@/components/server/JsonLd';
 import { Pricing } from '@/components/server/Pricing';
-import { homeRentalLd, pricingBreadcrumbLd, pricingRentalLd } from '@/lib/structured';
+import { pricingBreadcrumbLd, pricingRentalLd } from '@/lib/structured';
 import { createPageMetadata } from '@/lib/metadata';
 import Link from 'next/link';
 
@@ -15,7 +15,6 @@ export default function Page() {
     return (
         <>
             <JsonLd data={pricingBreadcrumbLd()} />
-            <JsonLd data={homeRentalLd()} />
             <JsonLd data={pricingRentalLd()} />
 
             <div className="container pt-24">

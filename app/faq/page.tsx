@@ -1,6 +1,6 @@
 import { Faq } from '@/components/server/Faq';
 import { JsonLd } from '@/components/server/JsonLd';
-import { faqLd } from '@/lib/structured';
+import { faqBreadcrumbLd, faqLd } from '@/lib/structured';
 import { createPageMetadata } from '@/lib/metadata';
 
 export const metadata = createPageMetadata({
@@ -13,6 +13,7 @@ export default function FaqPage() {
     return (
         <>
             <JsonLd data={faqLd()} />
+            <JsonLd data={faqBreadcrumbLd()} />
             <Faq />
         </>
     );

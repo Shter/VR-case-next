@@ -6,27 +6,8 @@ import { Metadata } from 'next';
 import { Analytics } from '@vercel/analytics/react';
 import { RetroBackgroundLoader } from '@/components/client/RetroBackgroundLoader';
 import { JsonLd } from '@/components/server/JsonLd';
+import { organizationLd } from '@/lib/structured';
 import './globals.css';
-
-const localBusinessSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
-    name: 'VR.CASE',
-    url: site.url,
-    telephone: '+54 11 2782-7150',
-    address: {
-        '@type': 'PostalAddress',
-        addressLocality: 'Buenos Aires',
-        addressRegion: 'CABA',
-        addressCountry: 'AR',
-    },
-    areaServed: {
-        '@type': 'City',
-        name: 'Buenos Aires',
-    },
-    priceRange: '$$',
-    sameAs: ['https://www.instagram.com/vr.case.ar'],
-};
 
 export const metadata: Metadata = {
     metadataBase: new URL(site.url),
@@ -72,7 +53,7 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
             <AppRouterCacheProvider>
                 <body className="relative min-h-screen overflow-x-hidden bg-[#04000f] text-[#f4f0ff]">
                     <RetroBackgroundLoader />
-                    <JsonLd data={localBusinessSchema} />
+                    <JsonLd data={organizationLd()} />
                     <div className="relative z-10 flex min-h-screen flex-col">
                         <Header />
                         <main className="flex-1">{children}</main>
