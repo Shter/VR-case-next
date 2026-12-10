@@ -30,9 +30,8 @@ export function Footer() {
                     <h3 className="mb-4 text-xl text-secondary">Servicios</h3>
                     <ul className="space-y-2">
                         <li><Link href="/alquiler">Alquiler de lentes VR</Link></li>
-                        <li><span className="opacity-70">Eventos corporativos</span></li>
-                        <li><span className="opacity-70">Fiestas infantiles</span></li>
-                        <li><span className="opacity-70">Excursiones VR</span></li>
+                        <li><Link href="/vr-buenos-aires">VR Buenos Aires</Link></li>
+                        <li><Link href="/juegos">Catálogo de juegos VR</Link></li>
                     </ul>
                 </div>
                 <div>
