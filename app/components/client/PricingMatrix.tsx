@@ -1,15 +1,22 @@
 'use client';
 
-import { useState } from 'react';
-import { PriceCard } from '@/components/client/PriceCard';
+import { useEffect, useRef, useState } from 'react';
 import type { PricingMatrixProps } from '@/types/allTypes';
 
 const formatHeadsetCountLabel = (count: number) => (count === 1 ? '1 visor' : `${count} visores`);
 
-export function PricingMatrix({ options, offersByHeadsets }: PricingMatrixProps) {
+export function PricingMatrix({ options, children }: PricingMatrixProps) {
     const fallbackValue = options[0]?.value ?? 1;
     const [selectedValue, setSelectedValue] = useState<number>(fallbackValue);
-    const selectedOffers = offersByHeadsets[selectedValue] ?? [];
+    const panelsContainerRef = useRef<HTMLDivElement>(null);
+
+    useEffect(() => {
+        const panels = panelsContainerRef.current?.querySelectorAll<HTMLElement>('[data-pricing-panel]');
+
+        panels?.forEach((panel) => {
+            panel.classList.toggle('hidden', panel.dataset.pricingPanel !== String(selectedValue));
+        });
+    }, [selectedValue]);
 
     return (
         <div className="card-glass rounded-2xl border-4 p-4 md:p-6">
@@ -30,9 +37,11 @@ export function PricingMatrix({ options, offersByHeadsets }: PricingMatrixProps)
                         return (
                             <button
                                 key={option.value}
+                                id={`pricing-option-${option.value}`}
                                 type="button"
                                 role="radio"
                                 aria-checked={isActive}
+                                aria-controls={`pricing-panel-${option.value}`}
                                 onClick={() => setSelectedValue(option.value)}
                                 className={[
                                     'rounded-2xl border-2 px-4 py-3 text-left transition focus-visible:outline-offset-4 focus-visible:outline-secondary cursor-pointer',
@@ -56,20 +65,8 @@ export function PricingMatrix({ options, offersByHeadsets }: PricingMatrixProps)
                 </div>
             </div>
 
-            <div className="mt-8">
-
-
-                {selectedOffers.length > 0 ? (
-                    <div className="grid gap-6 md:grid-cols-3">
-                        {selectedOffers.map((offer) => (
-                            <PriceCard key={offer.id} offer={offer} />
-                        ))}
-                    </div>
-                ) : (
-                    <p className="text-center text-sm text-white/70">
-                        No encontramos tarifas para esta combinación. Escribinos para un paquete a medida.
-                    </p>
-                )}
+            <div ref={panelsContainerRef} className="mt-8">
+                {children}
             </div>
         </div>
     );

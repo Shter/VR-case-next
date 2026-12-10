@@ -32,7 +32,7 @@ export const metadata: Metadata = {
         card: "summary_large_image",
         title: "VR Buenos Aires — Alquiler de lentes VR Meta Quest 3 | VR.CASE",
         description:
-            "Alquiler de realidad virtual en Buenos Aires con Meta Quest 3. Envío rápido, instalación y soporte.",
+            "Alquiler de realidad virtual en Buenos Aires con Meta Quest 3. Entrega coordinada en CABA y zona norte, instalación y soporte.",
         images: [asset('/images/on-station.webp')]
     },
     robots: { index: true, follow: true }

@@ -42,7 +42,7 @@ export function Footer() {
                         <br/>
                         Buenos Aires, CABA, Argentina
                         <br/>
-                        Teléfono: +54-11-2782-7150
+                        Teléfono: +54 11 2782-7150
                         <br/>
                         <a href="mailto:vr.case.ar@gmail.com">vr.case.ar@gmail.com</a>
                     </address>

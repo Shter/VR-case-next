@@ -9,11 +9,11 @@ import { homeBreadcrumbLd, homeRentalLd, pricingRentalLd } from "@/lib/structure
 
 export const metadata: Metadata = {
     title: 'Alquiler VR Meta Quest 3 Buenos Aires',
-    description: 'Alquilá lentes de realidad virtual Meta Quest 3 para eventos, corporativos y uso personal en Buenos Aires. Envío rápido, soporte incluido.',
+    description: 'Alquilá lentes de realidad virtual Meta Quest 3 para eventos, corporativos y uso personal en Buenos Aires. Entrega coordinada en CABA y zona norte, soporte incluido.',
     alternates: { canonical: "/", languages: { "es-AR": "/" } },
     openGraph: {
         title: 'Alquiler VR Meta Quest 3 Buenos Aires | VR.CASE',
-        description: 'Alquilá lentes de realidad virtual Meta Quest 3 para eventos, corporativos y uso personal en Buenos Aires. Envío rápido, soporte incluido.',
+        description: 'Alquilá lentes de realidad virtual Meta Quest 3 para eventos, corporativos y uso personal en Buenos Aires. Entrega coordinada en CABA y zona norte, soporte incluido.',
         url: '/',
         type: 'website',
     },

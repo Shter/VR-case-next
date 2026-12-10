@@ -7,7 +7,7 @@ export function JuegosCatalogSection(props: GamesCatalogClientProps) {
             <div className="flex flex-col items-center text-center">
                 <p className="text-sm font-semibold uppercase tracking-[0.3em] text-primary"></p>
                 <h1 className="text-4xl md:text-5xl font-extrabold mb-6 md:mb-8">
-                    Catálogo de juegos y aplicaciones de realidad virtual en Buenos Aires por VR-CASE
+                    Catálogo de juegos y aplicaciones de realidad virtual en Buenos Aires por VR.CASE
                 </h1>
                 <p className="text-lg opacity-90 mb-4 md:mb-8">
                     Nuestro catálogo reúne una selección curada de juegos y aplicaciones de realidad virtual,

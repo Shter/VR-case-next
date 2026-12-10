@@ -24,7 +24,7 @@ export type PricingSelectorOption = {
 
 export type PricingMatrixProps = {
     options: PricingSelectorOption[];
-    offersByHeadsets: PricingOfferGroups;
+    children: ReactNode;
 };
 
 type NavHref = Route | UrlObject;

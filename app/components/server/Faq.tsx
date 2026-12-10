@@ -41,7 +41,7 @@ export function Faq() {
                     ))}
                 </div>
 
-                <p className="mt-10 text-center text-white/80">Tu consulta no aparece? <Link href="/#contact" className="text-accent font-bold hover:underline">Escribinos y armamos una propuesta a medida.</Link></p>
+                <p className="mt-10 text-center text-white/80">Tu consulta no aparece? <Link href="/#contact" className="text-accent font-bold hover:underline">Escribinos y armamos una propuesta a medida</Link></p>
             </div>
         </section>
     );

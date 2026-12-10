@@ -5,12 +5,6 @@ import { homeRentalLd, pricingBreadcrumbLd, pricingRentalLd } from '@/lib/struct
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
-const AccentNoticeIcon = () => (
-    <span className="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full border-3 border-accent text-2xl leading-none">
-        !
-    </span>
-);
-
 export const metadata: Metadata = {
     title: 'Precios de alquiler VR en Buenos Aires (Meta Quest 3)',
     description:
@@ -51,11 +45,6 @@ export default function Page() {
                         instalación guiada, soporte remoto durante la experiencia del equipamiento
                     </p>
 
-                    <div className="self-center flex items-center gap-4 w-fit rounded-2xl text-center py-4 px-4 md:px-6 font-bold text-accent">
-                        <AccentNoticeIcon />
-                        <span>LOS PRECIOS PARA FECHAS FESTIVAS SE CONSULTAN CON EL OPERADOR</span>
-                        <AccentNoticeIcon />
-                    </div>
                 </div>
             </div>
 
@@ -78,7 +67,7 @@ export default function Page() {
                         <h2 className="text-2xl font-semibold">Cómo elegir el plan ideal</h2>
 
                         <p>
-                            Para demos breves o stands itinerantes recomendamos la modalidad por 2 a 4 horas. Los
+                            Para demos breves o stands itinerantes recomendamos la modalidad 4 horas. Los
                             eventos corporativos y activaciones de marketing suelen funcionar mejor con el plan diario,
                             mientras que producciones prolongadas optan por la semana completa
                         </p>
@@ -98,16 +87,16 @@ export default function Page() {
 
             <section className="container mb-12">
                 <div className="space-y-2">
-                    <div className="flex flex-col gap-1 text-center md:text-left md:flex-row md:items-center md:gap-3">
-                        <h2 className="text-2xl font-semibold">Beneficios de alquilar con</h2>
-                        <span className="header-logo font-bold text-xl">VR<span className="text-secondary">.CASE</span></span>
-                    </div>
+                    <h2 className="text-center text-2xl font-semibold md:text-left">
+                        Beneficios de alquilar con{' '}
+                        <span className="header-logo text-xl font-bold">VR<span className="text-secondary">.CASE</span></span>
+                    </h2>
 
                     <p>
                         Aprovechá la logística especializada en VR: monitoreamos estado de baterías, actualizaciones
                         de software y protocolos de higiene para que no pierdas tiempo técnico. Visitá la página de&nbsp;
                         <Link href="/vr-buenos-aires" className="text-accent font-bold hover:underline">VR Buenos Aires</Link>
-                        &nbsp;para conocer escenarios de uso, testimonios y recomendaciones de experiencias temáticas
+                        &nbsp;para conocer escenarios de uso y recomendaciones de experiencias temáticas
                     </p>
                 </div>
             </section>

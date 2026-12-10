@@ -13,7 +13,7 @@ const localBusinessSchema = {
     '@type': 'LocalBusiness',
     name: 'VR.CASE',
     url: site.url,
-    telephone: '+54-11-2782-7150',
+    telephone: '+54 11 2782-7150',
     address: {
         '@type': 'PostalAddress',
         addressLocality: 'Buenos Aires',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
         template: '%s | VR.CASE',
     },
     description:
-        "VR Buenos Aires: alquiler de lentes de realidad virtual Meta Quest 3 para eventos, corporativos y uso personal. Soporte completo y envío rápido",
+        "VR Buenos Aires: alquiler de lentes de realidad virtual Meta Quest 3 para eventos, corporativos y uso personal. Soporte completo y entrega coordinada en CABA y zona norte",
     keywords: [
         "alquiler meta quest 3",
         "lentes VR Buenos Aires",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     twitter: {
         card: "summary_large_image",
         title: "VR Buenos Aires — Alquiler de lentes VR Meta Quest 3 | VR.CASE",
-        description: "Alquiler de realidad virtual en Buenos Aires con Meta Quest 3. Envío rápido y soporte.",
+        description: "Alquiler de realidad virtual en Buenos Aires con Meta Quest 3. Entrega coordinada en CABA y zona norte y soporte.",
         images: [asset('/images/on-station.webp')]
     },
     robots: { index: true, follow: true },
