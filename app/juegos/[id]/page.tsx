@@ -1,4 +1,3 @@
-import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import type { GameFiltersState, PageProps } from '@/types/allTypes';
 import {
@@ -17,32 +16,28 @@ import { GAME_CATALOG_COPY_JUEGOS, GAME_DETAILS_COPY_JUEGOS } from '@/data/gameC
 import { GAMES_CATALOG_PAGE_SIZE } from '@/app/juegos/constants';
 import { fetchPreviewForGame } from '@/lib/games/previews';
 import { JsonLd } from '@/components/server/JsonLd';
+import { createPageMetadata } from '@/lib/metadata';
 
-export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps) {
     const paramsValue = await params;
     const game = await getGameById(paramsValue.id);
 
     if (!game) {
-        return {
+        return createPageMetadata({
             title: 'Juego VR no encontrado',
-            description: 'No pudimos encontrar esta experiencia de realidad virtual en la base de VR.CASE.'
-        } satisfies Metadata;
+            description: 'No pudimos encontrar esta experiencia de realidad virtual en la base de VR.CASE.',
+            path: `/juegos/${paramsValue.id}`,
+        });
     }
 
     const fallbackTitle = `Juego VR #${paramsValue.id}`;
 
-    return {
+    return createPageMetadata({
         title: game.name ?? fallbackTitle,
         description: game.description ?? 'Experiencia de realidad virtual disponible en VR.CASE Buenos Aires.',
-        alternates: { canonical: `/juegos/${paramsValue.id}` },
-        openGraph: {
-            title: game.name ?? fallbackTitle,
-            description: game.description ?? 'Experiencia de realidad virtual disponible en VR.CASE Buenos Aires.',
-            url: `/juegos/${paramsValue.id}`,
-            type: 'website',
-            ...(game.image_url ? { images: [{ url: game.image_url }] } : {}),
-        },
-    } satisfies Metadata;
+        path: `/juegos/${paramsValue.id}`,
+        image: game.image_url ?? undefined,
+    });
 }
 
 export default async function JuegoModalPage({ params, searchParams }: PageProps) {

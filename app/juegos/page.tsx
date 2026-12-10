@@ -1,4 +1,3 @@
-import type { Metadata } from 'next';
 import type { GameFiltersState, JuegosPageProps } from '@/types/allTypes';
 import {
     buildCatalogQueryString,
@@ -12,24 +11,13 @@ import { fetchGamesPage, fetchGenres } from '@/lib/games/queries';
 import { GAME_CATALOG_COPY_JUEGOS, GAME_DETAILS_COPY_JUEGOS } from '@/data/gameCatalogCopy';
 import { JuegosCatalogSection } from '@/app/juegos/components/JuegosCatalogSection';
 import { GAMES_CATALOG_PAGE_SIZE } from '@/app/juegos/constants';
+import { createPageMetadata } from '@/lib/metadata';
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
     title: 'Catálogo de juegos VR Buenos Aires — Meta Quest 3',
-    description: 'Más de 20 juegos seleccionados para Meta Quest 3: acción, ritmo, terror y multijugador. Explorá el catálogo y elegí tu experiencia VR.',
-    keywords: [
-        'realidad virtual buenos aires',
-        'juegos realidad virtual',
-        'meta quest buenos aires',
-        'catalogo vr juegos'
-    ],
-    alternates: { canonical: '/juegos' },
-    openGraph: {
-        title: 'Catálogo de juegos VR Buenos Aires — Meta Quest 3 | VR.CASE',
-        description: 'Más de 20 juegos seleccionados para Meta Quest 3: acción, ritmo, terror y multijugador. Explorá el catálogo y elegí tu experiencia VR.',
-        url: '/juegos',
-        type: 'website',
-    },
-};
+    description: 'Explorá más de 20 juegos para Meta Quest 3: acción, ritmo, terror y multijugador. Elegí tu experiencia VR en Buenos Aires.',
+    path: '/juegos',
+});
 
 export default async function JuegosPage({ searchParams }: JuegosPageProps) {
     const searchParamsValue = await searchParams;

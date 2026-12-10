@@ -31,20 +31,13 @@ const localBusinessSchema = {
 export const metadata: Metadata = {
     metadataBase: new URL(site.url),
     title: {
-        default: 'Alquiler VR Meta Quest 3 Buenos Aires | VR.CASE',
+        default: 'Alquiler VR Meta Quest 3 Buenos Aires',
         template: '%s | VR.CASE',
     },
     description:
-        "VR Buenos Aires: alquiler de lentes de realidad virtual Meta Quest 3 para eventos, corporativos y uso personal. Soporte completo y entrega coordinada en CABA y zona norte",
-    keywords: [
-        "alquiler meta quest 3",
-        "lentes VR Buenos Aires",
-        "realidad virtual Buenos Aires",
-        "VR eventos corporativos",
-        "VR Buenos Aires"
-    ],
+        "Alquilá lentes Meta Quest 3 para eventos y uso personal en Buenos Aires. Entrega coordinada en CABA y zona norte, con soporte incluido.",
     alternates: {
-        canonical: "/",
+        canonical: site.url,
         languages: { "es-AR": "/" }
     },
     openGraph: {
@@ -53,7 +46,7 @@ export const metadata: Metadata = {
         url: site.url,
         title: "VR Buenos Aires — Alquiler VR Meta Quest 3 | VR.CASE",
         description:
-            "Alquila lentes VR Meta Quest 3 en Buenos Aires: ideal para eventos y uso personal. Envío y soporte incluidos.",
+            "Alquilá lentes Meta Quest 3 para eventos y uso personal en Buenos Aires. Entrega coordinada en CABA y zona norte, con soporte incluido.",
         siteName: "VR.CASE",
         images: [{
             url: asset('/images/on-station.webp'),

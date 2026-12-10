@@ -1,42 +1,16 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 import { advantages, serviceCards } from '@/app/constants';
 import { JsonLd } from '@/components/server/JsonLd';
 import { asset } from '@/lib/site';
+import { createPageMetadata } from '@/lib/metadata';
 import { vrBuenosAiresBreadcrumbLd, vrServiceLd } from '@/lib/structured';
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
     title: 'Realidad Virtual Buenos Aires — Alquiler VR Meta Quest 3',
-    description:
-        'Llevamos VR Meta Quest 3 a tu evento, empresa o fiesta en CABA y zona norte. Instalación guiada, soporte en vivo y retiro coordinado.',
-    keywords: [
-        "VR Buenos Aires",
-        "VR Argentina",
-        "alquiler VR Buenos Aires",
-        "Meta Quest 3",
-        "realidad virtual Buenos Aires",
-        "VR para eventos"
-    ],
-    alternates: { canonical: "/vr-buenos-aires", languages: { "es-AR": "/vr-buenos-aires" } },
-    openGraph: {
-        type: "website",
-        locale: "es_AR",
-        title: "VR Buenos Aires | Realidad Virtual Buenos Aires",
-        description:
-            "Alquila lentes VR Meta Quest 3 en Buenos Aires. Ideal para eventos, fiestas y corporativos. Envío y soporte incluidos.",
-        url: "/vr-buenos-aires",
-        images: [{ url: asset('/images/on-station.webp') }]
-    },
-    twitter: {
-        card: "summary_large_image",
-        title: "VR Buenos Aires — Alquiler de lentes VR Meta Quest 3 | VR.CASE",
-        description:
-            "Alquiler de realidad virtual en Buenos Aires con Meta Quest 3. Entrega coordinada en CABA y zona norte, instalación y soporte.",
-        images: [asset('/images/on-station.webp')]
-    },
-    robots: { index: true, follow: true }
-};
+    description: 'Llevamos Meta Quest 3 a eventos y empresas en CABA y zona norte. Incluye instalación guiada, soporte en vivo y retiro coordinado.',
+    path: '/vr-buenos-aires',
+});
 
 export default function VRBuenosAiresPage() {
     return (

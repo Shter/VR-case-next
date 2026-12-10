@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { createPageMetadata } from '@/lib/metadata';
 import { Hero }          from "@/components/server/Hero";
 import { About }         from "@/components/server/About";
 import { Features }      from "@/components/server/Features";
@@ -7,17 +7,11 @@ import { Contact }       from "@/components/server/Contact";
 import { JsonLd }                                          from "@/components/server/JsonLd";
 import { homeBreadcrumbLd, homeRentalLd, pricingRentalLd } from "@/lib/structured";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
     title: 'Alquiler VR Meta Quest 3 Buenos Aires',
-    description: 'Alquilá lentes de realidad virtual Meta Quest 3 para eventos, corporativos y uso personal en Buenos Aires. Entrega coordinada en CABA y zona norte, soporte incluido.',
-    alternates: { canonical: "/", languages: { "es-AR": "/" } },
-    openGraph: {
-        title: 'Alquiler VR Meta Quest 3 Buenos Aires | VR.CASE',
-        description: 'Alquilá lentes de realidad virtual Meta Quest 3 para eventos, corporativos y uso personal en Buenos Aires. Entrega coordinada en CABA y zona norte, soporte incluido.',
-        url: '/',
-        type: 'website',
-    },
-};
+    description: 'Alquilá lentes Meta Quest 3 para eventos y uso personal en Buenos Aires. Entrega coordinada en CABA y zona norte, con soporte incluido.',
+    path: '/',
+});
 
 export default function Page() {
     return (
