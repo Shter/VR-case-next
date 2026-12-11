@@ -19,7 +19,7 @@ export function Footer() {
                 <div>
                     <h3 className="mb-4 text-xl text-secondary">Menú</h3>
                     <ul className="space-y-2">
-                        <li><Link href="/#home">Principal</Link></li>
+                        <li><Link href="/">Principal</Link></li>
                         <li><Link href="/vr-buenos-aires">VR Buenos Aires</Link></li>
                         <li><Link href="/#about">Sobre nosotros</Link></li>
                         <li><Link href="/#features">Ventajas</Link></li>
