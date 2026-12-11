@@ -4,6 +4,11 @@ const configuredFaviconPath = process.env.NEXT_PUBLIC_FAVICON_PATH ?? '/icons/fa
 
 export const site = {
     url: process.env.NEXT_PUBLIC_SITE_URL || defaultSiteUrl,
+    name: 'VR.CASE',
+    description: 'Servicio de alquiler de realidad virtual con Meta Quest 3 para eventos y experiencias privadas.',
+    serviceArea: 'Ciudad Autónoma de Buenos Aires (CABA) y zona norte GBA',
+    currency: 'ARS',
+    mainPaths: ['/', '/vr-buenos-aires', '/alquiler', '/juegos', '/faq', '/#contact'] as const,
     assetsBase: configuredAssetsBase.replace(/\/$/, ''),
     faviconPath: configuredFaviconPath,
 };
