@@ -47,7 +47,7 @@ export default function VRBuenosAiresPage() {
 
                     <Image
                         src={asset('/images/kitchen.webp')}
-                        alt="Meta Quest 3 listados para eventos corporativos en Buenos Aires"
+                        alt="Visores Meta Quest 3 preparados para eventos corporativos en Buenos Aires"
                         width={256}
                         height={256}
                         className="order-1 md:order-2 rounded-xl aspect-square object-cover w-full md:w-auto md:h-full border-4 bg-white/5 border-white/20"
@@ -69,7 +69,7 @@ export default function VRBuenosAiresPage() {
                             className="flex flex-col md:grid md:grid-cols-[1fr_auto] rounded-2xl p-8 border-4 bg-white/5 border-white/20 backdrop-blur">
                             <Image
                                 src={asset('/images/corporative.webp')}
-                                alt="Experiencias VR configuradas por VR.CASE"
+                                alt="Visores Meta Quest 3 configurados por VR.CASE para experiencias de realidad virtual"
                                 width={256}
                                 height={256}
                                 className="order-1 md:order-1 rounded-xl aspect-square object-cover w-full md:w-auto md:h-full border-4 bg-white/5 border-white/20"
@@ -132,7 +132,7 @@ export default function VRBuenosAiresPage() {
 
                     <Image
                         src={asset('/images/nature.webp')}
-                        alt="Equipo de soporte VR listo para asistir"
+                        alt="Equipo de realidad virtual listo para brindar asistencia durante un evento"
                         width={224}
                         height={224}
                         className="order-1 md:order-2 rounded-xl aspect-square object-cover w-full md:w-auto md:h-full border-4 bg-white/5 border-white/20"

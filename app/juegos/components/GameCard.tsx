@@ -37,7 +37,7 @@ export function GameCard({ game, queryString, detailBasePath, copy, onNavigateAc
                 {coverUrl ? (
                     <Image
                         src={coverUrl}
-                        alt={name}
+                        alt={`Portada de ${name}, juego de realidad virtual`}
                         fill
                         className="object-cover transition-transform duration-300 group-hover:scale-105"
                         sizes="(min-width: 1280px) 33vw, (min-width: 768px) 33vw, (min-width: 640px) 50vw, 100vw"

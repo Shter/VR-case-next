@@ -10,7 +10,7 @@ export function About() {
                     <div className="relative aspect-4/3 w-full overflow-hidden rounded-2xl border-4 border-white/30 md:aspect-auto md:h-full md:max-h-[600px]">
                         <Image
                             src={asset('/images/two-cases.webp')}
-                            alt="Headsets Meta Quest listos para alquiler en Buenos Aires"
+                            alt="Dos estuches con visores Meta Quest 3 preparados para alquiler en Buenos Aires"
                             fill
                             className="object-cover"
                             sizes="(max-width: 768px) 100vw, (max-width: 1280px) 28vw, 360px"

@@ -46,11 +46,21 @@ export function Footer() {
                         <a href="mailto:vr.case.ar@gmail.com">vr.case.ar@gmail.com</a>
                     </address>
                     <div className="mt-4 flex gap-3">
-                        <a href="https://wa.me/5491127827150" rel="nofollow" target="_blank">
-                            <Image src={asset('/icons/whatsapp.svg')} alt="WhatsApp" width={32} height={32}/>
+                        <a
+                            href="https://wa.me/5491127827150"
+                            rel="nofollow"
+                            target="_blank"
+                            aria-label="Contactar por WhatsApp"
+                        >
+                            <Image src={asset('/icons/whatsapp.svg')} alt="" width={32} height={32}/>
                         </a>
-                        <a href="https://instagram.com/vr.case.ar" rel="nofollow" target="_blank">
-                            <Image src={asset('/icons/instagram.svg')} alt="Instagram" width={32} height={32}/>
+                        <a
+                            href="https://instagram.com/vr.case.ar"
+                            rel="nofollow"
+                            target="_blank"
+                            aria-label="Contactar por Instagram"
+                        >
+                            <Image src={asset('/icons/instagram.svg')} alt="" width={32} height={32}/>
                         </a>
                     </div>
                 </div>

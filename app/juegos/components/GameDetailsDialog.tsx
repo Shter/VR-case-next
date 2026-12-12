@@ -119,7 +119,7 @@ export function GameDetailsDialog({
                     <div className="overflow-hidden rounded-2xl">
                         <Image
                             src={coverUrl}
-                            alt={title}
+                            alt={`Portada de ${title}, juego de realidad virtual`}
                             width={960}
                             height={540}
                             className="h-full w-full object-cover"

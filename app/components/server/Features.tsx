@@ -16,7 +16,7 @@ export function Features() {
                         >
                             <Image
                                 src={asset(it.img)}
-                                alt={it.title}
+                                alt=""
                                 width={96}
                                 height={96}
                                 className="mb-4 h-24 w-24 object-contain"
