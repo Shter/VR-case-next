@@ -1,11 +1,11 @@
 'use client';
 
-import Image from 'next/image';
 import Button from '@mui/material/Button';
 import CircularProgress from '@mui/material/CircularProgress';
 import { AppDialog } from '@/components/client/AppDialog';
 import type { GameDetailsDialogProps } from '@/types/allTypes';
 import { formatPlayerCountLabel, isMultiplayerGame } from '@/lib/juegos/playerCounts';
+import { GameCover } from './GameCover';
 
 function resolveGenreValue(
     genreIds: number[] | null | undefined,
@@ -74,7 +74,9 @@ export function GameDetailsDialog({
 }: GameDetailsDialogProps) {
     const fallbackTitle = game?.id ? `${copy.fallbackNamePrefix} ${game.id}` : copy.fallbackNamePrefix;
     const title = game?.name ?? fallbackTitle;
-    const coverUrl = preview?.posterUrl ?? null;
+    const previewPoster = typeof preview?.posterUrl === 'string' ? preview.posterUrl.trim() : '';
+    const storedCover = typeof game?.image_url === 'string' ? game.image_url.trim() : '';
+    const coverUrl = previewPoster || storedCover || null;
     const description = preview?.description ?? copy.descriptionPlaceholder;
     const videoUrl = preview?.videoUrl ?? null;
     const isMultiplayer = isMultiplayerGame(game ?? undefined);
@@ -117,17 +119,25 @@ export function GameDetailsDialog({
                     </div>
                 ) : coverUrl ? (
                     <div className="overflow-hidden rounded-2xl">
-                        <Image
+                        <GameCover
                             src={coverUrl}
+                            fallbackSrc={storedCover || null}
                             alt={`Portada de ${title}, juego de realidad virtual`}
                             width={960}
                             height={540}
                             className="h-full w-full object-cover"
                             sizes="(min-width: 768px) 60vw, 90vw"
-                            unoptimized
+                            fallbackLabel="Portada del juego no disponible"
                         />
                     </div>
-                ) : null}
+                ) : (
+                    <GameCover
+                        src={null}
+                        alt={`Portada de ${title}, juego de realidad virtual`}
+                        fallbackLabel="Portada del juego no disponible"
+                        fallbackClassName="min-h-48 rounded-2xl border border-white/10 bg-white/5"
+                    />
+                )}
 
                 <div className="grid gap-4 sm:grid-cols-2">
                     <SummaryCard title={copy.genreHeading} value={genreContent} />

@@ -1,10 +1,10 @@
 'use client';
 
 import type { MouseEvent } from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import type { GameCardProps } from '@/types/allTypes';
 import { buildGameDetailHref } from '@/lib/games/links';
+import { GameCover } from './GameCover';
 
 function isModifiedEvent(event: MouseEvent<HTMLAnchorElement>): boolean {
     return event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0;
@@ -15,7 +15,8 @@ export function GameCard({ game, queryString, detailBasePath, copy, onNavigateAc
         ? game.name.trim()
         : `${copy.card.fallbackNamePrefix} ${game.id}`;
     const previewPoster = typeof preview?.posterUrl === 'string' ? preview.posterUrl.trim() : '';
-    const coverUrl = previewPoster.length > 0 ? previewPoster : null;
+    const storedCover = typeof game.image_url === 'string' ? game.image_url.trim() : '';
+    const coverUrl = previewPoster || storedCover || null;
     const href = buildGameDetailHref(detailBasePath, game.id, queryString);
 
     const handleClick = (event: MouseEvent<HTMLAnchorElement>) => {
@@ -34,20 +35,15 @@ export function GameCard({ game, queryString, detailBasePath, copy, onNavigateAc
             className="group flex h-full flex-col overflow-hidden rounded-3xl border border-white/20 bg-white/5 text-white shadow-soft backdrop-blur transition hover:-translate-y-1 focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-primary/60"
         >
             <div className="relative h-48 w-full overflow-hidden border-b border-white/10 bg-white/10">
-                {coverUrl ? (
-                    <Image
-                        src={coverUrl}
-                        alt={`Portada de ${name}, juego de realidad virtual`}
-                        fill
-                        className="object-cover transition-transform duration-300 group-hover:scale-105"
-                        sizes="(min-width: 1280px) 33vw, (min-width: 768px) 33vw, (min-width: 640px) 50vw, 100vw"
-                        unoptimized
-                    />
-                ) : (
-                    <div className="flex h-full w-full items-center justify-center text-sm font-medium text-white/60">
-                        {copy.card.fallbackCoverLabel}
-                    </div>
-                )}
+                <GameCover
+                    src={coverUrl}
+                    fallbackSrc={storedCover || null}
+                    alt={`Portada de ${name}, juego de realidad virtual`}
+                    fallbackLabel={copy.card.fallbackCoverLabel}
+                    fill
+                    className="object-cover transition-transform duration-300 group-hover:scale-105"
+                    sizes="(min-width: 1280px) 33vw, (min-width: 768px) 33vw, (min-width: 640px) 50vw, 100vw"
+                />
             </div>
 
             <div className="flex flex-1 flex-col gap-4 p-6">

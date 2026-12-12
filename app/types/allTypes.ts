@@ -288,6 +288,19 @@ export type GameCardProps = {
     preview?: GamePreview;
 };
 
+export type GameCoverProps = {
+    src: string | null;
+    fallbackSrc?: string | null;
+    alt: string;
+    fallbackLabel: string;
+    sizes?: string;
+    fill?: boolean;
+    width?: number;
+    height?: number;
+    className?: string;
+    fallbackClassName?: string;
+};
+
 export type JuegosPageProps = {
     searchParams?: Record<string, string | string[] | undefined>;
 };
