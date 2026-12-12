@@ -1,4 +1,22 @@
 import type { Route } from 'next';
+import type { Game } from '@/types/allTypes';
+
+export function slugifyGameName(name: string | null | undefined, gameId: number | string): string {
+    const slug = typeof name === 'string'
+        ? name
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, '-')
+            .replace(/^-+|-+$/g, '')
+        : '';
+
+    return slug || `juego-${gameId}`;
+}
+
+export function buildGameSlug(game: Pick<Game, 'id' | 'name'>): string {
+    return slugifyGameName(game.name, game.id);
+}
 
 function normalizeBasePath(basePath: string): string {
     if (!basePath || basePath === '/') {
@@ -21,10 +39,16 @@ function withQuery(target: string, queryString?: string): string {
     return `${target}${normalizedQuery}`;
 }
 
-export function buildGameDetailHref(basePath: string, gameId: number | string, queryString?: string): Route {
+export function buildGameDetailHref(
+    basePath: string,
+    gameId: number | string,
+    queryString?: string,
+    gameName?: string | null
+): Route {
     const normalizedBase = normalizeBasePath(basePath);
-    const encodedId = encodeURIComponent(String(gameId));
-    const targetBase = normalizedBase ? `${normalizedBase}/${encodedId}` : `/${encodedId}`;
+    const gameSlug = slugifyGameName(gameName, gameId);
+    const encodedSlug = encodeURIComponent(gameSlug);
+    const targetBase = normalizedBase ? `${normalizedBase}/${encodedSlug}` : `/${encodedSlug}`;
 
     return withQuery(targetBase, queryString) as Route;
 }

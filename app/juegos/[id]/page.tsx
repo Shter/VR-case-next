@@ -1,4 +1,4 @@
-import { notFound } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import type { GameFiltersState, PageProps } from '@/types/allTypes';
 import {
     buildCatalogQueryString,
@@ -8,8 +8,8 @@ import {
     parsePageParam,
     parseSearchParam
 } from '@/lib/juegos/filters';
-import { buildGamesListHref } from '@/lib/games/links';
-import { fetchGamesPage, fetchGenres, getGameById } from '@/lib/games/queries';
+import { buildGameSlug, buildGamesListHref } from '@/lib/games/links';
+import { fetchGamesPage, fetchGenres, getGameById, getGameBySlug } from '@/lib/games/queries';
 import { StandaloneGameDialog } from '@/app/juegos/components/StandaloneGameDialog';
 import { JuegosCatalogSection } from '@/app/juegos/components/JuegosCatalogSection';
 import { GAME_CATALOG_COPY_JUEGOS, GAME_DETAILS_COPY_JUEGOS } from '@/data/gameCatalogCopy';
@@ -21,7 +21,9 @@ import { juegoBreadcrumbLd } from '@/lib/structured';
 
 export async function generateMetadata({ params }: PageProps) {
     const paramsValue = await params;
-    const game = await getGameById(paramsValue.id);
+    const game = /^\d+$/.test(paramsValue.id)
+        ? await getGameById(paramsValue.id)
+        : await getGameBySlug(paramsValue.id);
 
     if (!game) {
         return createPageMetadata({
@@ -36,7 +38,7 @@ export async function generateMetadata({ params }: PageProps) {
     return createPageMetadata({
         title: game.name ?? fallbackTitle,
         description: game.description ?? 'Experiencia de realidad virtual disponible en VR.CASE Buenos Aires.',
-        path: `/juegos/${paramsValue.id}`,
+        path: `/juegos/${buildGameSlug(game)}`,
         image: game.image_url ?? undefined,
     });
 }
@@ -57,7 +59,7 @@ export default async function JuegoModalPage({ params, searchParams }: PageProps
     const currentPage = parsePageParam(searchParamsValue?.page);
     const [genres, game, initialData] = await Promise.all([
         fetchGenres(),
-        getGameById(paramsValue.id),
+        /^\d+$/.test(paramsValue.id) ? getGameById(paramsValue.id) : getGameBySlug(paramsValue.id),
         fetchGamesPage(filtersFromParams, GAMES_CATALOG_PAGE_SIZE, currentPage)
     ]);
 
@@ -65,22 +67,28 @@ export default async function JuegoModalPage({ params, searchParams }: PageProps
         notFound();
     }
 
-    const preview = await fetchPreviewForGame(game);
     const filtersQuery = buildCatalogQueryString(filtersFromParams, currentPage);
+    const gameSlug = buildGameSlug(game);
+    if (paramsValue.id !== gameSlug) {
+        const redirectQuery = filtersQuery ? `?${filtersQuery}` : '';
+        permanentRedirect(`/juegos/${gameSlug}${redirectQuery}`);
+    }
+
+    const preview = await fetchPreviewForGame(game);
     const backHref = buildGamesListHref('/juegos', filtersQuery);
     const gameSchema = {
         '@context': 'https://schema.org',
         '@type': 'VideoGame',
         name: game.name,
         description: game.description,
-        url: `https://vr-case.com.ar/juegos/${game.id}`,
+        url: `https://vr-case.com.ar/juegos/${gameSlug}`,
         gamePlatform: 'Meta Quest 3',
         provider: { '@type': 'Organization', name: 'VR.CASE' },
     };
 
     return (
         <>
-            <JsonLd data={juegoBreadcrumbLd(game, String(game.id))} />
+            <JsonLd data={juegoBreadcrumbLd(game, gameSlug)} />
             <JsonLd data={gameSchema} />
             <JuegosCatalogSection
                 initialGames={initialData.games}

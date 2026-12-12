@@ -3,6 +3,7 @@ import { supabaseClient } from '@/lib/supabase/client';
 import type { Game, GameFiltersState, Genre } from '@/types/allTypes';
 import { normalizeGame } from '@/lib/juegos/normalizers';
 import { MULTIPLAYER_FILTER_EXPRESSION, SOLO_FILTER_EXPRESSION } from '@/lib/juegos/playerCounts';
+import { buildGameSlug } from '@/lib/games/links';
 
 const DEFAULT_PAGE_LIMIT = 6;
 
@@ -129,3 +130,30 @@ async function fetchGameByIdInternal(rawId: string): Promise<Game | null> {
 }
 
 export const getGameById = cache(fetchGameByIdInternal);
+
+async function fetchAllGamesInternal(): Promise<Game[]> {
+    const { data, error } = await supabaseClient
+        .from('games')
+        .select('*')
+        .order('name', { ascending: true });
+
+    if (error) {
+        console.error('[supabase] failed to fetch all games', error);
+        throw new Error('No pudimos cargar el catálogo de juegos.');
+    }
+
+    return (data ?? []).map((item) => normalizeGame(item as Game));
+}
+
+export const getAllGames = cache(fetchAllGamesInternal);
+
+export async function getGameBySlug(slug: string): Promise<Game | null> {
+    const normalizedSlug = decodeURIComponent(slug).trim().toLowerCase();
+
+    if (!normalizedSlug) {
+        return null;
+    }
+
+    const games = await getAllGames();
+    return games.find((game) => buildGameSlug(game) === normalizedSlug) ?? null;
+}

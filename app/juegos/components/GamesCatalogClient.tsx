@@ -3,8 +3,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { MouseEvent } from 'react';
 import type { Game, GamePreviewDictionary, GamesCatalogClientProps } from '@/types/allTypes';
-import { buildGameDetailHref, buildGamesListHref } from '@/lib/games/links';
-import { fetchGameClientById } from '@/lib/games/client';
+import { buildGameDetailHref, buildGameSlug, buildGamesListHref } from '@/lib/games/links';
+import { fetchGameClientBySlug } from '@/lib/games/client';
 import { GameDetailsDialog } from './GameDetailsDialog';
 import { GameBrowser } from "@/app/juegos/components/GameBrowser"
 
@@ -50,6 +50,7 @@ export function GamesCatalogClient({
         const store = knownGamesRef.current;
         games.forEach((game) => {
             store.set(toCacheKey(game.id), game);
+            store.set(buildGameSlug(game), game);
         });
     }, []);
 
@@ -67,6 +68,7 @@ export function GamesCatalogClient({
 
     const openModalWithGame = useCallback((game: Game, href: string, { skipHistory } = { skipHistory: false }) => {
         knownGamesRef.current.set(toCacheKey(game.id), game);
+        knownGamesRef.current.set(buildGameSlug(game), game);
         pendingIdRef.current = toCacheKey(game.id);
         setModalError(null);
         setModalGame(game);
@@ -78,15 +80,15 @@ export function GamesCatalogClient({
         }
     }, [pushModalHistory]);
 
-    const fetchAndOpenById = useCallback(async (encodedId: string, { skipHistory = false } = {}) => {
-        const decodedId = decodeURIComponent(encodedId);
-        pendingIdRef.current = decodedId;
+    const fetchAndOpenBySlug = useCallback(async (encodedSlug: string, { skipHistory = false } = {}) => {
+        const decodedSlug = decodeURIComponent(encodedSlug);
+        pendingIdRef.current = decodedSlug;
         setIsModalLoading(true);
         setModalError(null);
 
         try {
-            const fetched = await fetchGameClientById(decodedId);
-            const href = buildGameDetailHref(detailBasePath, fetched.id, currentQueryString);
+            const fetched = await fetchGameClientBySlug(decodedSlug);
+            const href = buildGameDetailHref(detailBasePath, fetched.id, currentQueryString, fetched.name);
             openModalWithGame(fetched, href, { skipHistory });
         } catch (error) {
             console.error('[games] failed to open modal', error);
@@ -125,8 +127,8 @@ export function GamesCatalogClient({
             const resolvedPath = normalizeBasePath(window.location.pathname);
 
             if (normalizedBase && resolvedPath.startsWith(`${normalizedBase}/`)) {
-                const id = resolvedPath.slice(normalizedBase.length + 1) || '';
-                const cacheKey = decodeURIComponent(id);
+                const slug = resolvedPath.slice(normalizedBase.length + 1) || '';
+                const cacheKey = decodeURIComponent(slug);
                 const cached = knownGamesRef.current.get(cacheKey);
                 const href = `${window.location.pathname}${window.location.search}`;
 
@@ -135,7 +137,7 @@ export function GamesCatalogClient({
                     return;
                 }
 
-                void fetchAndOpenById(id, { skipHistory: true });
+                void fetchAndOpenBySlug(slug, { skipHistory: true });
                 return;
             }
 
@@ -149,7 +151,7 @@ export function GamesCatalogClient({
         return () => {
             window.removeEventListener('popstate', handlePopState);
         };
-    }, [fetchAndOpenById, normalizedBase, openModalWithGame]);
+    }, [fetchAndOpenBySlug, normalizedBase, openModalWithGame]);
 
     const handleRetry = useCallback(() => {
         const id = pendingIdRef.current;
@@ -157,8 +159,8 @@ export function GamesCatalogClient({
             return;
         }
 
-        void fetchAndOpenById(encodeURIComponent(id), { skipHistory: true });
-    }, [fetchAndOpenById]);
+        void fetchAndOpenBySlug(encodeURIComponent(id), { skipHistory: true });
+    }, [fetchAndOpenBySlug]);
 
     return (
         <>

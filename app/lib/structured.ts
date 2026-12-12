@@ -2,6 +2,7 @@ import { pricingItems } from '@/app/constants';
 import { faqCategories } from '@/app/data/faq';
 import type { Game, Offer } from '@/types/allTypes';
 import { absoluteAsset, site } from '@/lib/site';
+import { buildGameSlug } from '@/lib/games/links';
 
 const instagramProfile = 'https://www.instagram.com/vr.case.ar';
 
@@ -178,7 +179,7 @@ export const juegosItemListLd = (games: Game[]) => ({
         item: {
             '@type': 'VideoGame',
             name: game.name ?? `Juego VR ${game.id}`,
-            url: `${site.url}/juegos/${game.id}`,
+            url: `${site.url}/juegos/${buildGameSlug(game)}`,
             ...(game.image_url ? { image: game.image_url } : {}),
         },
     })),

@@ -17,7 +17,7 @@ export function GameCard({ game, queryString, detailBasePath, copy, onNavigateAc
     const previewPoster = typeof preview?.posterUrl === 'string' ? preview.posterUrl.trim() : '';
     const storedCover = typeof game.image_url === 'string' ? game.image_url.trim() : '';
     const coverUrl = previewPoster || storedCover || null;
-    const href = buildGameDetailHref(detailBasePath, game.id, queryString);
+    const href = buildGameDetailHref(detailBasePath, game.id, queryString, name);
 
     const handleClick = (event: MouseEvent<HTMLAnchorElement>) => {
         if (!onNavigateAction || isModifiedEvent(event)) {

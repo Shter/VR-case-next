@@ -1,37 +1,30 @@
 import { supabaseClient } from '@/lib/supabase/client';
 import type { Game } from '@/types/allTypes';
 import { normalizeGame } from '@/lib/juegos/normalizers';
+import { buildGameSlug } from '@/lib/games/links';
 
-export async function fetchGameClientById(rawId: string | number): Promise<Game> {
-    const normalizedValue = typeof rawId === 'number'
-        ? rawId
-        : decodeURIComponent(rawId.toString()).trim();
+export async function fetchGameClientBySlug(rawSlug: string): Promise<Game> {
+    const normalizedSlug = decodeURIComponent(rawSlug).trim().toLowerCase();
 
-    if (normalizedValue === '' || typeof normalizedValue === 'undefined') {
+    if (!normalizedSlug) {
         throw new Error('invalid-game-id');
     }
 
-    const numericCandidate = typeof normalizedValue === 'number'
-        ? normalizedValue
-        : Number(normalizedValue);
-    const shouldUseNumeric = typeof normalizedValue === 'number'
-        || (!Number.isNaN(numericCandidate) && /^\d+$/.test(String(normalizedValue)));
-
-    const queryValue = shouldUseNumeric ? numericCandidate : normalizedValue;
-
     const { data, error } = await supabaseClient
         .from('games')
-        .select('*')
-        .eq('id', queryValue)
-        .maybeSingle();
+        .select('*');
 
     if (error) {
         throw error;
     }
 
-    if (!data) {
+    const game = (data ?? [])
+        .map((item) => normalizeGame(item as Game))
+        .find((candidate) => buildGameSlug(candidate) === normalizedSlug);
+
+    if (!game) {
         throw new Error('not-found');
     }
 
-    return normalizeGame(data as Game);
+    return game;
 }
