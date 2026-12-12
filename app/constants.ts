@@ -190,3 +190,5 @@ export const defaultEvents: Array<keyof WindowEventMap> = ['mousedown', 'touchst
 
 export const hourlyRentalNotice = 'El alquiler por horas es válido hasta las 20:00.\n' +
     'Si la reserva finaliza después, se toma como día completo';
+
+export const pricingNotice = 'Los precios pueden variar en feriados, vísperas y fines de semana largos. Consultá la tarifa por WhatsApp.';

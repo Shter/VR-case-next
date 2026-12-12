@@ -1,47 +1,20 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 import { advantages, serviceCards } from '@/app/constants';
 import { JsonLd } from '@/components/server/JsonLd';
 import { asset } from '@/lib/site';
+import { createPageMetadata } from '@/lib/metadata';
 import { vrBuenosAiresBreadcrumbLd, vrServiceLd } from '@/lib/structured';
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
     title: 'Realidad Virtual Buenos Aires — Alquiler VR Meta Quest 3',
-    description:
-        'Llevamos VR Meta Quest 3 a tu evento, empresa o fiesta en CABA y zona norte. Instalación guiada, soporte en vivo y retiro coordinado.',
-    keywords: [
-        "VR Buenos Aires",
-        "VR Argentina",
-        "alquiler VR Buenos Aires",
-        "Meta Quest 3",
-        "realidad virtual Buenos Aires",
-        "VR para eventos"
-    ],
-    alternates: { canonical: "/vr-buenos-aires", languages: { "es-AR": "/vr-buenos-aires" } },
-    openGraph: {
-        type: "website",
-        locale: "es_AR",
-        title: "VR Buenos Aires | Realidad Virtual Buenos Aires",
-        description:
-            "Alquila lentes VR Meta Quest 3 en Buenos Aires. Ideal para eventos, fiestas y corporativos. Envío y soporte incluidos.",
-        url: "/vr-buenos-aires",
-        images: [{ url: asset('/images/on-station.webp') }]
-    },
-    twitter: {
-        card: "summary_large_image",
-        title: "VR Buenos Aires — Alquiler de lentes VR Meta Quest 3 | VR.CASE",
-        description:
-            "Alquiler de realidad virtual en Buenos Aires con Meta Quest 3. Entrega coordinada en CABA y zona norte, instalación y soporte.",
-        images: [asset('/images/on-station.webp')]
-    },
-    robots: { index: true, follow: true }
-};
+    description: 'Llevamos Meta Quest 3 a eventos y empresas en CABA y zona norte. Incluye instalación guiada, soporte en vivo y retiro coordinado.',
+    path: '/vr-buenos-aires',
+});
 
 export default function VRBuenosAiresPage() {
     return (
-        <main>
-            <section className="container pt-24 pb-8 md:pb-16 ">
+        <section className="container pt-24 pb-8 md:pb-16 ">
                 <JsonLd data={vrBuenosAiresBreadcrumbLd()}/>
                 <JsonLd data={vrServiceLd()}/>
 
@@ -66,7 +39,7 @@ export default function VRBuenosAiresPage() {
                     <ul className="order-2 md:order-1 md:grid-cols-2 lg:grid-cols-3">
                         {advantages.map(({title, text}) => (
                             <li key={title} className="my-3">
-                                <h2 className="text-xl font-semibold">{title}</h2>
+                                <h3 className="text-xl font-semibold">{title}</h3>
                                 <p>{text}</p>
                             </li>
                         ))}
@@ -74,7 +47,7 @@ export default function VRBuenosAiresPage() {
 
                     <Image
                         src={asset('/images/kitchen.webp')}
-                        alt="Meta Quest 3 listados para eventos corporativos en Buenos Aires"
+                        alt="Visores Meta Quest 3 preparados para eventos corporativos en Buenos Aires"
                         width={256}
                         height={256}
                         className="order-1 md:order-2 rounded-xl aspect-square object-cover w-full md:w-auto md:h-full border-4 bg-white/5 border-white/20"
@@ -96,7 +69,7 @@ export default function VRBuenosAiresPage() {
                             className="flex flex-col md:grid md:grid-cols-[1fr_auto] rounded-2xl p-8 border-4 bg-white/5 border-white/20 backdrop-blur">
                             <Image
                                 src={asset('/images/corporative.webp')}
-                                alt="Experiencias VR configuradas por VR.CASE"
+                                alt="Visores Meta Quest 3 configurados por VR.CASE para experiencias de realidad virtual"
                                 width={256}
                                 height={256}
                                 className="order-1 md:order-1 rounded-xl aspect-square object-cover w-full md:w-auto md:h-full border-4 bg-white/5 border-white/20"
@@ -119,23 +92,23 @@ export default function VRBuenosAiresPage() {
                         <h2 className="text-2xl font-semibold mb-4">Cómo funciona?</h2>
                         <ol className="space-y-2 text-base">
                             <li>
-                                <span className="font-semibold text-secondary">1. Contactanos:</span> contanos qué
+                                <span className="font-semibold text-secondary">Contactanos:</span> contanos qué
                                 necesitás y por cuánto
                                 tiempo querés vivir la experiencia
                             </li>
                             <li>
                                 <span
-                                    className="font-semibold text-secondary">2. Coordinamos la entrega:</span> llevamos
+                                    className="font-semibold text-secondary">Coordinamos la entrega:</span> llevamos
                                 el Meta Quest 3
                                 directamente a tu domicilio en CABA
                             </li>
                             <li>
-                                <span className="font-semibold text-secondary">3. Disfrutá y jugá:</span> recibís una
+                                <span className="font-semibold text-secondary">Disfrutá y jugá:</span> recibís una
                                 inducción express y te
                                 sumergís en la realidad virtual. Nosotros nos ocupamos del resto
                             </li>
                             <li>
-                                <span className="font-semibold text-secondary">4. Retiro programado:</span> al finalizar
+                                <span className="font-semibold text-secondary">Retiro programado:</span> al finalizar
                                 el período, pasamos a
                                 buscar el equipo sin que tengas que preocuparte por nada
                             </li>
@@ -159,7 +132,7 @@ export default function VRBuenosAiresPage() {
 
                     <Image
                         src={asset('/images/nature.webp')}
-                        alt="Equipo de soporte VR listo para asistir"
+                        alt="Equipo de realidad virtual listo para brindar asistencia durante un evento"
                         width={224}
                         height={224}
                         className="order-1 md:order-2 rounded-xl aspect-square object-cover w-full md:w-auto md:h-full border-4 bg-white/5 border-white/20"
@@ -203,7 +176,6 @@ export default function VRBuenosAiresPage() {
                     <Link href="/#contact" className="btn btn--ghost w-full sm:w-64 text-center">Hablar con un
                         especialista</Link>
                 </div>
-            </section>
-        </main>
+        </section>
     );
 }

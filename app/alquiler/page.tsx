@@ -1,36 +1,20 @@
 import { JsonLd } from '@/components/server/JsonLd';
 import { Pricing } from '@/components/server/Pricing';
-import { asset } from '@/lib/site';
-import { homeRentalLd, pricingBreadcrumbLd, pricingRentalLd } from '@/lib/structured';
-import type { Metadata } from 'next';
+import { pricingBreadcrumbLd, pricingRentalLd } from '@/lib/structured';
+import { createPageMetadata } from '@/lib/metadata';
 import Link from 'next/link';
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
     title: 'Precios de alquiler VR en Buenos Aires (Meta Quest 3)',
-    description:
-        'Alquilá lentes Meta Quest 3 por horas, día o semana. Desde $50.000. Envío gratis en CABA y zona norte. Soporte en vivo incluido.',
-    alternates: { canonical: "/alquiler", languages: { "es-AR": "/alquiler" } },
-    openGraph: {
-        type: "website",
-        locale: "es_AR",
-        title: 'Precios de alquiler VR Buenos Aires (Meta Quest 3) | VR.CASE',
-        description: 'Alquilá Meta Quest 3 por horas, día o semana. Desde $50.000. Envío gratis CABA.',
-        url: "/alquiler",
-        images: [{ url: asset('/images/in-case.webp') }]
-    },
-    twitter: {
-        card: "summary_large_image",
-        title: "Precios de alquiler VR — VR Buenos Aires | VR.CASE",
-        description: "Consulta tarifas de Meta Quest 3 en Buenos Aires.",
-        images: [asset('/images/in-case.webp')]
-    }
-};
+    description: 'Alquilá Meta Quest 3 por horas, día o semana en Buenos Aires. Tarifas desde $50.000, entrega coordinada y soporte en vivo.',
+    path: '/alquiler',
+    image: '/images/in-case.webp',
+});
 
 export default function Page() {
     return (
         <>
             <JsonLd data={pricingBreadcrumbLd()} />
-            <JsonLd data={homeRentalLd()} />
             <JsonLd data={pricingRentalLd()} />
 
             <div className="container pt-24">

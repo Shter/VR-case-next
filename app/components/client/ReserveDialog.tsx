@@ -63,7 +63,7 @@ export function ReserveDialog({
                         size="large"
                         sx={{ p: 2 }}
                     >
-                        <Image src={asset('/icons/whatsapp.svg')} alt="WhatsApp" width={80} height={80} />
+                        <Image src={asset('/icons/whatsapp.svg')} alt="" width={80} height={80} />
                     </IconButton>
                     <IconButton
                         component="a"
@@ -75,7 +75,7 @@ export function ReserveDialog({
                         size="large"
                         sx={{ p: 2 }}
                     >
-                        <Image src={asset('/icons/instagram.svg')} alt="Instagram" width={80} height={80} />
+                        <Image src={asset('/icons/instagram.svg')} alt="" width={80} height={80} />
                     </IconButton>
                 </Stack>
             </AppDialog>
