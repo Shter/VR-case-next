@@ -1,7 +1,6 @@
 import Image from 'next/image';
 import Button from '@mui/material/Button';
 import Stack from '@mui/material/Stack';
-import Tooltip from '@mui/material/Tooltip';
 import { asset } from '@/lib/site';
 
 const contactButtonBaseSx = {
@@ -50,8 +49,6 @@ export function Contact() {
                 justifyContent="center"
                 alignItems="center"
             >
-                <Tooltip title="WhatsApp: +54 11 2782-7150" enterDelay={200} leaveDelay={0}>
-                    <span>
                         <Button
                             component="a"
                             href="https://wa.me/5491127827150"
@@ -64,11 +61,6 @@ export function Contact() {
                         >
                             <Image src={asset('/icons/whatsapp.svg')} alt="" width={40} height={40} priority/>
                         </Button>
-                    </span>
-                </Tooltip>
-
-                <Tooltip title="instagram.com/vr.case.ar" enterDelay={200} leaveDelay={0}>
-                    <span>
                         <Button
                             component="a"
                             href="https://instagram.com/vr.case.ar"
@@ -81,11 +73,6 @@ export function Contact() {
                         >
                             <Image src={asset('/icons/instagram.svg')} alt="" width={40} height={40}/>
                         </Button>
-                    </span>
-                </Tooltip>
-
-                <Tooltip title="vr.case.ar@gmail.com" enterDelay={200} leaveDelay={0}>
-                    <span>
                         <Button
                             component="a"
                             href="mailto:vr.case.ar@gmail.com"
@@ -102,8 +89,6 @@ export function Contact() {
                                 className="brightness-0 invert"
                             />
                         </Button>
-                    </span>
-                </Tooltip>
             </Stack>
         </div>
     );
