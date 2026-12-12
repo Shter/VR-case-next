@@ -7,9 +7,9 @@ export function Footer() {
         <footer className="bg-dark text-white pt-16 pb-6">
             <div className="container grid grid-cols-2 gap-10 sm:grid-cols-3 md:grid-cols-4">
                 <div>
-                    <h3 className="font-bold header-logo">
+                    <div className="font-bold header-logo">
                         VR<span className="text-secondary">.CASE</span>
-                    </h3>
+                    </div>
 
                     <p>
                         Servicio de alquiler de VR Meta Quest 3 para eventos, activaciones y experiencias privadas en
@@ -17,7 +17,7 @@ export function Footer() {
                     </p>
                 </div>
                 <div>
-                    <h3 className="mb-4 text-xl text-secondary">Menú</h3>
+                    <div className="mb-4 text-xl text-secondary">Menú</div>
                     <ul className="space-y-2">
                         <li><Link href="/">Principal</Link></li>
                         <li><Link href="/vr-buenos-aires">VR Buenos Aires</Link></li>
@@ -27,7 +27,7 @@ export function Footer() {
                     </ul>
                 </div>
                 <div>
-                    <h3 className="mb-4 text-xl text-secondary">Servicios</h3>
+                    <div className="mb-4 text-xl text-secondary">Servicios</div>
                     <ul className="space-y-2">
                         <li><Link href="/alquiler">Alquiler de lentes VR</Link></li>
                         <li><Link href="/vr-buenos-aires">VR Buenos Aires</Link></li>
@@ -35,7 +35,7 @@ export function Footer() {
                     </ul>
                 </div>
                 <div>
-                    <h3 className="mb-4 text-xl text-secondary">Contactos</h3>
+                    <div className="mb-4 text-xl text-secondary">Contactos</div>
                     <address className="not-italic leading-6">
                         VR.CASE
                         <br/>

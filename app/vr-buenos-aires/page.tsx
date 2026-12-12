@@ -14,8 +14,7 @@ export const metadata = createPageMetadata({
 
 export default function VRBuenosAiresPage() {
     return (
-        <main>
-            <section className="container pt-24 pb-8 md:pb-16 ">
+        <section className="container pt-24 pb-8 md:pb-16 ">
                 <JsonLd data={vrBuenosAiresBreadcrumbLd()}/>
                 <JsonLd data={vrServiceLd()}/>
 
@@ -40,7 +39,7 @@ export default function VRBuenosAiresPage() {
                     <ul className="order-2 md:order-1 md:grid-cols-2 lg:grid-cols-3">
                         {advantages.map(({title, text}) => (
                             <li key={title} className="my-3">
-                                <h2 className="text-xl font-semibold">{title}</h2>
+                                <h3 className="text-xl font-semibold">{title}</h3>
                                 <p>{text}</p>
                             </li>
                         ))}
@@ -93,23 +92,23 @@ export default function VRBuenosAiresPage() {
                         <h2 className="text-2xl font-semibold mb-4">Cómo funciona?</h2>
                         <ol className="space-y-2 text-base">
                             <li>
-                                <span className="font-semibold text-secondary">1. Contactanos:</span> contanos qué
+                                <span className="font-semibold text-secondary">Contactanos:</span> contanos qué
                                 necesitás y por cuánto
                                 tiempo querés vivir la experiencia
                             </li>
                             <li>
                                 <span
-                                    className="font-semibold text-secondary">2. Coordinamos la entrega:</span> llevamos
+                                    className="font-semibold text-secondary">Coordinamos la entrega:</span> llevamos
                                 el Meta Quest 3
                                 directamente a tu domicilio en CABA
                             </li>
                             <li>
-                                <span className="font-semibold text-secondary">3. Disfrutá y jugá:</span> recibís una
+                                <span className="font-semibold text-secondary">Disfrutá y jugá:</span> recibís una
                                 inducción express y te
                                 sumergís en la realidad virtual. Nosotros nos ocupamos del resto
                             </li>
                             <li>
-                                <span className="font-semibold text-secondary">4. Retiro programado:</span> al finalizar
+                                <span className="font-semibold text-secondary">Retiro programado:</span> al finalizar
                                 el período, pasamos a
                                 buscar el equipo sin que tengas que preocuparte por nada
                             </li>
@@ -177,7 +176,6 @@ export default function VRBuenosAiresPage() {
                     <Link href="/#contact" className="btn btn--ghost w-full sm:w-64 text-center">Hablar con un
                         especialista</Link>
                 </div>
-            </section>
-        </main>
+        </section>
     );
 }
