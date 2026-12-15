@@ -5,13 +5,13 @@ export const faqCategories: FaqCategory[] = [
         title: 'Dispositivos y características técnicas',
         items: [
             { question: 'Cuánto tiempo funcionan los visores de realidad virtual sin cargarlos?', answer: 'Los visores Meta Quest 3 funcionan de manera autónoma y cuentan con una batería interna. Además, cada dispositivo incluye dos baterías externas intercambiables que permiten extender el tiempo de uso durante el evento.' },
-            { question: 'Cuánto dura cada batería externa?', answer: 'La duración de cada batería puede variar según el tipo de uso y la actividad que se esté realizando.' },
-            { question: 'Cuánto dura el ciclo completo de uso con las dos baterías?', answer: 'Con las dos baterías externas, el tiempo de uso puede alcanzar aproximadamente entre 3,5 y 4 horas, dependiendo del juego y de la intensidad de uso.' },
+            { question: 'Cuánto dura cada batería externa?', answer: 'La duración de cada batería aproximadamente 1.5 hora.' },
+            { question: 'Cuánto dura el ciclo completo de uso con las dos baterías?', answer: 'Con las dos baterías externas, el tiempo de uso puede alcanzar aproximadamente 4 horas, dependiendo del juego y de la intensidad de uso.' },
             { question: 'Es necesario cargar los dispositivos antes de utilizarlos?', answer: 'No tienen que preocuparse por eso! Entregamos los dispositivos cargados y listos para usar.' },
             { question: 'Necesito una computadora o un celular para utilizar los visores?', answer: 'No. Los Meta Quest 3 funcionan de manera autónoma, sin necesidad de conectarlos a una computadora ni a un celular.' },
             { question: 'Necesito conexión a internet para utilizar la realidad virtual?', answer: 'Para utilizar los visores es necesario contar con una buena conexión Wi-Fi en el lugar donde se realizará la actividad. Recomendamos verificar previamente que haya una buena señal de internet para garantizar el correcto funcionamiento de los dispositivos.' },
             { question: 'Es difícil utilizar los visores si nunca probé la realidad virtual?', answer: 'No hace falta tener experiencia previa! Los dispositivos son intuitivos y fáciles de usar. Antes del alquiler, les enviamos instrucciones para que puedan familiarizarse con su funcionamiento. También podemos orientarlos en la elección de los juegos.' },
-            { question: 'Puedo utilizar los visores si uso anteojos?', answer: 'Si este es su caso, pueden consultarnos antes de reservar para que podamos orientarlos.' },
+            { question: 'Puedo utilizar los visores si uso anteojos?', answer: 'Sí, el Meta Quest 3 se puede usar con anteojos. Si tenés dudas sobre tu armazón, consultanos antes de reservar.' },
             { question: 'Todos los dispositivos son iguales?', answer: 'Sí. Todos nuestros dispositivos son Meta Quest 3, por lo que pertenecen al mismo modelo y cuentan con las mismas características.' },
             { question: 'Puedo alquilar los dispositivos para probarlos antes de contratar el servicio para un evento?', answer: 'Podemos conversar sobre una modalidad de alquiler para que conozcan los dispositivos antes de organizar un evento. Escríbannos y evaluaremos qué alternativa puede resultarles conveniente.' },
         ],
@@ -56,10 +56,10 @@ export const faqCategories: FaqCategory[] = [
             { question: 'Qué incluye el alquiler de los dispositivos?', answer: 'El alquiler incluye los visores Meta Quest 3, sus baterías externas, los estuches de protección y los juegos disponibles en cada dispositivo. También les compartimos instrucciones de uso, recomendaciones de juegos y asistencia online durante el alquiler.' },
             { question: 'La entrega y el retiro están incluidos en el precio?', answer: 'La logística de entrega y retiro se cotiza según la ubicación del evento. Les informamos el costo correspondiente junto con el presupuesto.' },
             { question: 'Puedo retirar los dispositivos personalmente?', answer: 'Sí. El horario y el lugar de retiro se coordinan previamente con nosotros.' },
-            { question: 'Cómo se realiza el pago?', answer: 'Al momento de solicitar el presupuesto, les informaremos cómo realizar el pago y confirmar la reserva.' },
+            { question: 'Cómo se realiza el pago?', answer: 'Al momento de solicitar el presupuesto, les informaremos cómo realizar el pago y confirmar la reserva. Aceptamos efectivo, transferencia y Mercado Pago' },
             { question: 'Puedo solicitar factura?', answer: 'Sí, podemos emitir la factura correspondiente de acuerdo con nuestra condición fiscal. Si necesitan una factura con datos específicos, les pedimos que nos los compartan previamente.' },
             { question: 'Cómo puedo reservar los dispositivos?', answer: 'Pueden escribirnos indicando la fecha, el tipo de evento, la cantidad de dispositivos y la ubicación. Les confirmaremos la disponibilidad y les enviaremos la propuesta con las condiciones para avanzar con la reserva.' },
-            { question: 'Puedo cambiar la fecha o cancelar una reserva?', answer: 'Si necesitan modificar una reserva, les pedimos que se comuniquen con nosotros lo antes posible para evaluar las alternativas disponibles.' },
+            { question: 'Puedo cambiar la fecha o cancelar una reserva?', answer: 'Si necesitan modificar una reserva, les pedimos que se comuniquen con nosotros lo antes posible para evaluar las alternativas disponibles. Podés cambiar la fecha sin costo hasta 8 horas antes' },
         ],
     },
     {
@@ -79,7 +79,7 @@ export const faqCategories: FaqCategory[] = [
     {
         title: 'Seguridad y comodidad',
         items: [
-            { question: 'A partir de qué edad pueden utilizarse los visores de realidad virtual?', answer: 'La edad recomendada depende de las indicaciones del fabricante y de cada experiencia. Antes de publicar una edad específica, es importante consultar las recomendaciones oficiales de Meta y las condiciones de cada juego. Si el alquiler es para chicos, pueden consultarnos para elegir opciones adecuadas.' },
+            { question: 'A partir de qué edad pueden utilizarse los visores de realidad virtual?', answer: 'La edad recomendada depende de las indicaciones del fabricante y de cada experiencia. Si el alquiler es para chicos, pueden consultarnos para elegir opciones adecuadas.' },
             { question: 'Hay un límite de tiempo de uso de VR para los chicos?', answer: 'Es recomendable realizar pausas y adaptar la duración de cada turno a la edad y comodidad de los participantes. No es necesario que una persona utilice el visor durante toda la actividad: pueden organizarse turnos para que todos tengan la oportunidad de probarlo.' },
             { question: 'Los chicos pueden utilizar los visores sin supervisión de un adulto?', answer: 'Recomendamos que los menores utilicen los dispositivos bajo la supervisión de una persona adulta responsable, especialmente si es su primera experiencia con realidad virtual.' },
             { question: 'La realidad virtual puede provocar mareos o molestias?', answer: 'Algunas personas pueden experimentar mareos, cansancio visual o incomodidad, especialmente durante sus primeras experiencias. Si alguien siente alguna molestia, debe detener el juego y quitarse el visor. También es recomendable comenzar con experiencias tranquilas y realizar pausas.' },
