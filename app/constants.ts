@@ -48,7 +48,7 @@ export const serviceCards = [
 ];
 
 export const featuresItems = [
-  { img: '/images/gamepad.webp', title: 'Más de 100 juegos', text: 'Una enorme biblioteca de los juegos y aplicaciones VR más populares' },
+  { img: '/images/gamepad.webp', title: '+50 juegos para instalar', text: 'Elegí los que quieras para tu evento' },
   { img: '/images/lightning.webp', title: 'Favorito por su rendimiento', text: 'Pantalla mejorada y procesador para una experiencia fluida' },
   { img: '/images/support.webp', title: 'Online soporte completo', text: 'Asesoramiento y asistencia durante todo el período de alquiler' },
   { img: '/images/prise.webp', title: 'Equipo profesional', text: 'Solo dispositivos originales con garantía y mantenimiento' },
