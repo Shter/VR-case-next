@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { advantages, serviceCards } from '@/app/constants';
@@ -6,7 +7,7 @@ import { asset } from '@/lib/site';
 import { createPageMetadata } from '@/lib/metadata';
 import { vrBuenosAiresBreadcrumbLd, vrServiceLd } from '@/lib/structured';
 
-export const metadata = createPageMetadata({
+export const metadata: Metadata = createPageMetadata({
     title: 'Realidad Virtual Buenos Aires — Alquiler VR Meta Quest 3',
     description: 'Llevamos Meta Quest 3 a eventos y empresas en CABA y zona norte. Incluye instalación guiada, soporte en vivo y retiro coordinado.',
     path: '/vr-buenos-aires',

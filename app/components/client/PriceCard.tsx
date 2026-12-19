@@ -25,8 +25,8 @@ export function PriceCard({ offer }: PriceCardProps) {
                 <ul className="space-y-2 mb-2">
                     <li>{offer.rentLimit}</li>
                     <li className="border-y-1 py-2 border-secondary">{offer.headsets} x Meta Quest 3</li>
-                    <li>Envío sin cargo (CABA)</li>
-                    <li>Consultá por otras zonas</li>
+                    <li>Entrega y retiro sin cargo en CABA</li>
+                    <li>Zona Norte: sin cargo en algunas zonas, consultá con tu dirección</li>
 
                     {isHourlyOffer ? (
                         <li className="text-xs text-white/80">

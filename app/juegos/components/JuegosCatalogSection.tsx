@@ -10,9 +10,10 @@ export function JuegosCatalogSection(props: GamesCatalogClientProps) {
                     Catálogo de juegos y aplicaciones de realidad virtual en Buenos Aires por VR.CASE
                 </h1>
                 <p className="text-lg opacity-90 mb-4 md:mb-8">
-                    Nuestro catálogo reúne una selección curada de juegos y aplicaciones de realidad virtual,
-                    cuidadosamente probados y recomendados, con fichas detalladas que incluyen jugabilidad, controles,
-                    modos multijugador y características clave para que elijas la mejor experiencia VR
+                    Una selección de nuestros juegos más pedidos, actualizada periódicamente. Tenemos más de 50 títulos
+                    disponibles para instalar:
+                    <a className="text-accent font-bold hover:underline" href="/#contact"> escribinos </a>
+                    si buscás uno que no está en esta lista
                 </p>
             </div>
 

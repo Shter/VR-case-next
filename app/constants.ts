@@ -28,7 +28,7 @@ export const advantages = [
     },
     {
         title: 'Planes flexibles',
-        text: 'Alquiler por día, fin de semana o semana, adaptado a tus tiempos y necesidades',
+        text: 'Alquiler por día, semana, adaptado a tus tiempos y necesidades',
     },
 ];
 
@@ -48,7 +48,7 @@ export const serviceCards = [
 ];
 
 export const featuresItems = [
-  { img: '/images/gamepad.webp', title: 'Más de 100 juegos', text: 'Una enorme biblioteca de los juegos y aplicaciones VR más populares' },
+  { img: '/images/gamepad.webp', title: '+50 juegos para instalar', text: 'Elegí los que quieras para tu evento' },
   { img: '/images/lightning.webp', title: 'Favorito por su rendimiento', text: 'Pantalla mejorada y procesador para una experiencia fluida' },
   { img: '/images/support.webp', title: 'Online soporte completo', text: 'Asesoramiento y asistencia durante todo el período de alquiler' },
   { img: '/images/prise.webp', title: 'Equipo profesional', text: 'Solo dispositivos originales con garantía y mantenimiento' },
@@ -60,7 +60,7 @@ export const pricingItems: PricingOfferGroups = {
     1: [
         {
             id: '4h-1',
-            rentLimit: 'Uso de 4 a 6 horas',
+            rentLimit: 'Uso de 4 horas',
             title: 'VR por 4 horas',
             headsets: 1,
             period: '4h',
@@ -90,7 +90,7 @@ export const pricingItems: PricingOfferGroups = {
     2: [
         {
             id: '4h-2',
-            rentLimit: 'Uso de 4 a 6 horas',
+            rentLimit: 'Uso de 4 horas',
             title: 'VR por 4 horas',
             headsets: 2,
             period: '4h',
@@ -120,7 +120,7 @@ export const pricingItems: PricingOfferGroups = {
     3: [
         {
             id: '4h-3',
-            rentLimit: 'Uso de 4 a 6 horas',
+            rentLimit: 'Uso de 4 horas',
             title: 'VR por 4 horas',
             headsets: 3,
             period: '4h',
@@ -150,7 +150,7 @@ export const pricingItems: PricingOfferGroups = {
     4: [
         {
             id: '4h-4',
-            rentLimit: 'Uso de 4 a 6 horas',
+            rentLimit: 'Uso de 4 horas',
             title: 'VR por 4 horas',
             headsets: 4,
             period: '4h',

@@ -19,8 +19,8 @@ export const faqCategories: FaqCategory[] = [
     {
         title: 'Juegos y contenido',
         items: [
-            { question: 'Qué juegos están instalados en los visores?', answer: 'Cada dispositivo cuenta con una biblioteca de más de 20 juegos y experiencias de diferentes géneros. Podemos compartirles las opciones disponibles para que elijan las que mejor se adapten a su evento.' },
-            { question: 'Cuántos juegos hay disponibles en cada dispositivo y qué géneros ofrecen?', answer: 'Cada visor cuenta con una biblioteca de más de 20 juegos y experiencias de distintos géneros, como acción, aventura, deportes, ritmo y música, disparos, terror, creatividad y exploración. Podemos compartirles las opciones disponibles para que elijan las que mejor se adapten a su evento.' },
+            { question: 'Qué juegos están instalados en los visores?', answer: 'Cada visor llega con más de 20 juegos y experiencias ya instalados. Además, podemos instalar otros de nuestra biblioteca (más de 50 títulos) a pedido, según la disponibilidad y compatibilidad con Meta Quest 3.' },
+            { question: 'Cuántos juegos hay disponibles en cada dispositivo y qué géneros ofrecen?', answer: 'En nuestro catálogo online mostramos una selección de los juegos más populares, y la lista se actualiza. Contamos con más de 50 juegos disponibles para instalar: si no ves el que buscás, consultanos y lo revisamos.' },
             { question: 'Hay juegos para chicos y adultos?', answer: 'Sí. Contamos con juegos y experiencias de distintos géneros y niveles de intensidad, para diferentes edades y preferencias. Podemos orientarlos para elegir las opciones más adecuadas para los participantes de su evento.' },
             { question: 'Se puede jugar de a dos o con varias personas al mismo tiempo?', answer: 'Depende del juego. Algunos permiten jugar en modo multijugador utilizando varios visores, mientras que otros están diseñados para una experiencia individual.' },
             { question: 'Qué pasa si no sé qué juegos elegir?', answer: 'No hay problema! Podemos compartirles recomendaciones y descripciones de los juegos disponibles, teniendo en cuenta la edad de los participantes, sus intereses y el tipo de evento.' },
@@ -54,7 +54,7 @@ export const faqCategories: FaqCategory[] = [
         items: [
             { question: 'Cuál es el tiempo mínimo de alquiler?', answer: 'Ofrecemos distintas modalidades de alquiler, entre ellas opciones de 4 horas y de 24 horas. Consulten por la alternativa que mejor se adapte a la organización de su evento.' },
             { question: 'Qué incluye el alquiler de los dispositivos?', answer: 'El alquiler incluye los visores Meta Quest 3, sus baterías externas, los estuches de protección y los juegos disponibles en cada dispositivo. También les compartimos instrucciones de uso, recomendaciones de juegos y asistencia online durante el alquiler.' },
-            { question: 'La entrega y el retiro están incluidos en el precio?', answer: 'La logística de entrega y retiro se cotiza según la ubicación del evento. Les informamos el costo correspondiente junto con el presupuesto.' },
+            { question: 'La entrega y el retiro están incluidos en el precio?', answer: 'En CABA, la entrega y el retiro no tienen costo. En zona Norte, según la ubicación, también pueden ser sin cargo; si no es el caso, te informamos el costo junto con el presupuesto. Escribinos tu dirección y te lo confirmamos.' },
             { question: 'Puedo retirar los dispositivos personalmente?', answer: 'Sí. El horario y el lugar de retiro se coordinan previamente con nosotros.' },
             { question: 'Cómo se realiza el pago?', answer: 'Al momento de solicitar el presupuesto, les informaremos cómo realizar el pago y confirmar la reserva. Aceptamos efectivo, transferencia y Mercado Pago' },
             { question: 'Puedo solicitar factura?', answer: 'Sí, podemos emitir la factura correspondiente de acuerdo con nuestra condición fiscal. Si necesitan una factura con datos específicos, les pedimos que nos los compartan previamente.' },
@@ -65,8 +65,8 @@ export const faqCategories: FaqCategory[] = [
     {
         title: 'Entrega y organización',
         items: [
-            { question: 'Realizan entregas fuera de CABA?', answer: 'Sí, podemos coordinar entregas en CABA y alrededores. Para otras ubicaciones, pueden consultarnos indicando la dirección del evento y evaluaremos la posibilidad y el costo de la logística.' },
-            { question: 'Cuánto cuesta la entrega y el retiro?', answer: 'El costo depende de la ubicación del evento. Una vez que nos indiquen la dirección, les informaremos el importe correspondiente a la entrega y el retiro de los dispositivos.' },
+            { question: 'Realizan entregas fuera de CABA?', answer: 'Sí. Entregamos en CABA y zona Norte, y evaluamos otras ubicaciones. Pasanos la dirección del evento y te confirmamos si la entrega es sin cargo o cuál es el costo.' },
+            { question: 'Cuánto cuesta la entrega y el retiro?', answer: 'En CABA no tiene costo. En zona Norte depende de la ubicación: en varias zonas es sin cargo. Para otras ubicaciones, calculamos el costo según la distancia y te lo informamos antes de confirmar.' },
             { question: 'Podemos coordinar un horario de entrega conveniente?', answer: 'Sí. Coordinamos previamente el horario de entrega y retiro teniendo en cuenta la organización de su evento y la disponibilidad logística.' },
             { question: 'Cuándo retiran los dispositivos si contrato el alquiler por 24 horas?', answer: 'El horario de retiro se acuerda previamente con ustedes. Coordinamos los horarios de entrega y retiro para que resulten cómodos para la organización del evento.' },
             { question: 'En qué condiciones se entregan los dispositivos?', answer: 'Entregamos los visores cargados, preparados y listos para usar, junto con sus baterías externas y estuches de protección.' },

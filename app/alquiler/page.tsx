@@ -1,10 +1,11 @@
 import { JsonLd } from '@/components/server/JsonLd';
 import { Pricing } from '@/components/server/Pricing';
 import { pricingBreadcrumbLd, pricingRentalLd } from '@/lib/structured';
+import type { Metadata } from 'next';
 import { createPageMetadata } from '@/lib/metadata';
 import Link from 'next/link';
 
-export const metadata = createPageMetadata({
+export const metadata: Metadata = createPageMetadata({
     title: 'Precios de alquiler VR en Buenos Aires (Meta Quest 3)',
     description: 'Alquilá Meta Quest 3 por horas, día o semana en Buenos Aires. Tarifas desde $50.000, entrega coordinada y soporte en vivo.',
     path: '/alquiler',
@@ -25,8 +26,8 @@ export default function Page() {
 
                     <p className="text-lg opacity-90 mb-2 md:mb-4">
                         Elegí entre planes por sesión, día completo o semana y recibí los headsets Meta Quest 3 listos
-                        para usar con entrega en Buenos Aires (BA) y zona Norte. Todas las tarifas incluyen asesoramiento previo,
-                        instalación guiada, soporte remoto durante la experiencia del equipamiento
+                        para usar. Entrega en CABA y zona Norte. En CABA no tiene costo; en zona Norte depende de la ubicación (muchas zonas también sin cargo).
+                        Todas las tarifas incluyen asesoramiento previo, instalación guiada, soporte remoto durante la experiencia del equipamiento
                     </p>
 
                 </div>

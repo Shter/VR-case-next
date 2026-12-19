@@ -1,4 +1,5 @@
 import { notFound, permanentRedirect } from 'next/navigation';
+import type { Metadata } from 'next';
 import type { GameFiltersState, PageProps } from '@/types/allTypes';
 import {
     buildCatalogQueryString,
@@ -19,7 +20,7 @@ import { JsonLd } from '@/components/server/JsonLd';
 import { createPageMetadata } from '@/lib/metadata';
 import { juegoBreadcrumbLd } from '@/lib/structured';
 
-export async function generateMetadata({ params }: PageProps) {
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
     const paramsValue = await params;
     const game = /^\d+$/.test(paramsValue.id)
         ? await getGameById(paramsValue.id)
