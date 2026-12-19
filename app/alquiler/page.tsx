@@ -25,8 +25,8 @@ export default function Page() {
 
                     <p className="text-lg opacity-90 mb-2 md:mb-4">
                         Elegí entre planes por sesión, día completo o semana y recibí los headsets Meta Quest 3 listos
-                        para usar con entrega en Buenos Aires (BA) y zona Norte. Todas las tarifas incluyen asesoramiento previo,
-                        instalación guiada, soporte remoto durante la experiencia del equipamiento
+                        para usar. Entrega en CABA y zona Norte. En CABA no tiene costo; en zona Norte depende de la ubicación (muchas zonas también sin cargo).
+                        Todas las tarifas incluyen asesoramiento previo, instalación guiada, soporte remoto durante la experiencia del equipamiento
                     </p>
 
                 </div>
