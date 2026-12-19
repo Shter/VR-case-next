@@ -28,7 +28,7 @@ export const advantages = [
     },
     {
         title: 'Planes flexibles',
-        text: 'Alquiler por día, fin de semana o semana, adaptado a tus tiempos y necesidades',
+        text: 'Alquiler por día, semana, adaptado a tus tiempos y necesidades',
     },
 ];
 
@@ -60,7 +60,7 @@ export const pricingItems: PricingOfferGroups = {
     1: [
         {
             id: '4h-1',
-            rentLimit: 'Uso de 4 a 6 horas',
+            rentLimit: 'Uso de 4 horas',
             title: 'VR por 4 horas',
             headsets: 1,
             period: '4h',
@@ -90,7 +90,7 @@ export const pricingItems: PricingOfferGroups = {
     2: [
         {
             id: '4h-2',
-            rentLimit: 'Uso de 4 a 6 horas',
+            rentLimit: 'Uso de 4 horas',
             title: 'VR por 4 horas',
             headsets: 2,
             period: '4h',
@@ -120,7 +120,7 @@ export const pricingItems: PricingOfferGroups = {
     3: [
         {
             id: '4h-3',
-            rentLimit: 'Uso de 4 a 6 horas',
+            rentLimit: 'Uso de 4 horas',
             title: 'VR por 4 horas',
             headsets: 3,
             period: '4h',
@@ -150,7 +150,7 @@ export const pricingItems: PricingOfferGroups = {
     4: [
         {
             id: '4h-4',
-            rentLimit: 'Uso de 4 a 6 horas',
+            rentLimit: 'Uso de 4 horas',
             title: 'VR por 4 horas',
             headsets: 4,
             period: '4h',
