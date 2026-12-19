@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import type { GameFiltersState, JuegosPageProps } from '@/types/allTypes';
 import {
     buildCatalogQueryString,
@@ -15,7 +16,7 @@ import { createPageMetadata } from '@/lib/metadata';
 import { JsonLd } from '@/components/server/JsonLd';
 import { juegosBreadcrumbLd, juegosItemListLd } from '@/lib/structured';
 
-export const metadata = createPageMetadata({
+export const metadata: Metadata = createPageMetadata({
     title: 'Catálogo de juegos VR Buenos Aires — Meta Quest 3',
     description: 'Explorá más de 20 juegos para Meta Quest 3: acción, ritmo, terror y multijugador. Elegí tu experiencia VR en Buenos Aires.',
     path: '/juegos',

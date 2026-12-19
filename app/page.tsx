@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import { createPageMetadata } from '@/lib/metadata';
 import { Hero }          from "@/components/server/Hero";
 import { About }         from "@/components/server/About";
@@ -7,7 +8,7 @@ import { Contact }       from "@/components/server/Contact";
 import { JsonLd }                                          from "@/components/server/JsonLd";
 import { homeRentalLd } from '@/lib/structured';
 
-export const metadata = createPageMetadata({
+export const metadata: Metadata = createPageMetadata({
     title: 'Alquiler VR Meta Quest 3 Buenos Aires',
     description: 'Alquilá lentes Meta Quest 3 para eventos y uso personal en Buenos Aires. Entrega coordinada en CABA y zona norte, con soporte incluido.',
     path: '/',

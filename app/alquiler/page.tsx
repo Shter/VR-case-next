@@ -1,10 +1,11 @@
 import { JsonLd } from '@/components/server/JsonLd';
 import { Pricing } from '@/components/server/Pricing';
 import { pricingBreadcrumbLd, pricingRentalLd } from '@/lib/structured';
+import type { Metadata } from 'next';
 import { createPageMetadata } from '@/lib/metadata';
 import Link from 'next/link';
 
-export const metadata = createPageMetadata({
+export const metadata: Metadata = createPageMetadata({
     title: 'Precios de alquiler VR en Buenos Aires (Meta Quest 3)',
     description: 'Alquilá Meta Quest 3 por horas, día o semana en Buenos Aires. Tarifas desde $50.000, entrega coordinada y soporte en vivo.',
     path: '/alquiler',
